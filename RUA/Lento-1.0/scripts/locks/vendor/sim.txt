@@ -1,0 +1,7 @@
+h5py==3.16.0
+imageio-ffmpeg==0.6.0
+mink==0.0.5
+qpsolvers==4.13.0
+quadprog==0.1.14
+robosuite==1.5.2
+termcolor==3.4.0

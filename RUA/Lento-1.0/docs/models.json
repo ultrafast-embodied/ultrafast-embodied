@@ -1,0 +1,400 @@
+{
+  "Lento-1.0": {
+    "repository": "RLinf/Lento-1.0",
+    "revision": "47e7a4fd104a298165e3ac110b15200707e5e108",
+    "manifest": {
+      ".gitattributes": {
+        "size": 1570,
+        "sha256": null,
+        "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+      },
+      "LICENSE": {
+        "size": 11544,
+        "sha256": null,
+        "blobId": "f938136e3adacfd92be087f6e113b5d6d97f678f"
+      },
+      "README.md": {
+        "size": 8931,
+        "sha256": null,
+        "blobId": "48057df4b79b6125dd7846ec4979129f1a5fa1ee"
+      },
+      "chat_template.jinja": {
+        "size": 9004,
+        "sha256": null,
+        "blobId": "9bd39df8984ba783a0b32cf2ebcd2117136e79ff"
+      },
+      "config.json": {
+        "size": 4312,
+        "sha256": null,
+        "blobId": "706cebd746c4b6f2b1d1f892630867acfdfd3df8"
+      },
+      "generation_config.json": {
+        "size": 202,
+        "sha256": null,
+        "blobId": "023756cfadf88e5bf69eefeee3e172f38c448d64"
+      },
+      "merges.txt": {
+        "size": 3353259,
+        "sha256": null,
+        "blobId": "a494e019ca1502219fd0128658b979e5f05ae8e8"
+      },
+      "model-00001-of-00018.safetensors": {
+        "size": 3966730552,
+        "sha256": "358a200bf6a351d4c105d7c815caf26fc06a288d367666499cb066537c5c480a",
+        "blobId": "f3560e9ae04c96cb2e7be3a951e7b7c5aaf2dd3b"
+      },
+      "model-00002-of-00018.safetensors": {
+        "size": 3043080328,
+        "sha256": "1719a364d2433ad48cb335655714aad024184643dfd274c6e3590e539435bee5",
+        "blobId": "ba8df894ebe4ee63ec045632f1ab6b7cc11e5e9d"
+      },
+      "model-00003-of-00018.safetensors": {
+        "size": 2542796952,
+        "sha256": "2e1bf62cbcd406eaa64b60d10353e1f0ef4039d0976e56f05cabe953454f9968",
+        "blobId": "a2da5e6cd6307a6cae13d04820ab0d31b47b48bd"
+      },
+      "model-00004-of-00018.safetensors": {
+        "size": 3988973152,
+        "sha256": "76d9f890a47c1fd6ea19fc040aa6834cd7dfbf600d7cf07764b8d37bd913c289",
+        "blobId": "9de4710cf75c325ba62386b36bb8322bed674d73"
+      },
+      "model-00005-of-00018.safetensors": {
+        "size": 2099339864,
+        "sha256": "813d6a81de1b7ded3c5da3bbdafe8a6e7470d84705c347a404ef12c149f21e11",
+        "blobId": "97ce9f52a2c3afdd882dca13c27c6f662064b791"
+      },
+      "model-00006-of-00018.safetensors": {
+        "size": 3979553696,
+        "sha256": "03432369129108f3973bc57d6a9512d79d06981c94679d4696217c2f84c7cd7a",
+        "blobId": "364c34c6f87693236ed02645e0bb9f5b96a28d6f"
+      },
+      "model-00007-of-00018.safetensors": {
+        "size": 2108759344,
+        "sha256": "21f08e1c0c7f78609403fb949082d904dacbd279fb50770991e860bf8569497b",
+        "blobId": "13239870b12cde8ec904b8167521b51f53753486"
+      },
+      "model-00008-of-00018.safetensors": {
+        "size": 3979553696,
+        "sha256": "5f5089d935744b58aeb1581a15ff6d25b0ccff882b17b4f5b2060cc05c29ba80",
+        "blobId": "dc4fb9bb3ad14d6f7e00683e012b7c92afa9dce8"
+      },
+      "model-00009-of-00018.safetensors": {
+        "size": 2108759344,
+        "sha256": "79b9f19fb047295f89ee0eec53f72c362c71589d83d8389697450aeb3e97f517",
+        "blobId": "947af4f2b41ff804d622611b06aab0fd0100155b"
+      },
+      "model-00010-of-00018.safetensors": {
+        "size": 3979553696,
+        "sha256": "ad498ccdb5f37408538a938733a93b6ff8e6ffced925848deb5759856c93edd4",
+        "blobId": "11e82df0025671a7e3886ba12555845d3591d4c4"
+      },
+      "model-00011-of-00018.safetensors": {
+        "size": 2108759344,
+        "sha256": "ceb897a116fffa88d8cbb395183e89edd3c1f902e0063c0452a6f55737bdb91d",
+        "blobId": "c3fad506edb287ded50c6ceebce247f43eb3561f"
+      },
+      "model-00012-of-00018.safetensors": {
+        "size": 3979553696,
+        "sha256": "f3555dfca3a7338e4f79f2cb6409ff01c78b63fc589ffe0b529e1abf091d691f",
+        "blobId": "ef39bb2fd5883d6eb3d3cdf58feaa4818e1a4339"
+      },
+      "model-00013-of-00018.safetensors": {
+        "size": 2108759344,
+        "sha256": "6a053f3347a0a0793a2bed7b8bb747fd3dfdca9ad939bce3f7c69147cae65435",
+        "blobId": "86fc039f81cd7d2554569497c66bb06d61163855"
+      },
+      "model-00014-of-00018.safetensors": {
+        "size": 3979553696,
+        "sha256": "4c7ef3d5f17f239d497a76fdc18453aab1c52a9197b20d828af99e8c5ae6007b",
+        "blobId": "827ee0243a7d400f1be0d597eb801fc24d272782"
+      },
+      "model-00015-of-00018.safetensors": {
+        "size": 2108759344,
+        "sha256": "59b4cb8ccc875c14a0e87094f83665e8712700de78a13e8cea77657078561618",
+        "blobId": "c53a9cde5681a8988a33558d77dd9f021560b627"
+      },
+      "model-00016-of-00018.safetensors": {
+        "size": 3979564040,
+        "sha256": "3cddac51f9dd1e2a4b9d680cdd22ad1f8d60e368b9cf4f8ea9a1b5cdb5eb0033",
+        "blobId": "94e63b1bfe36d80a5279e9d1f9427af04bf66715"
+      },
+      "model-00017-of-00018.safetensors": {
+        "size": 2108759344,
+        "sha256": "4c34560824f8c7ed9bef247edc0da10c295f10694bffe1b93e6faa11663c6f7b",
+        "blobId": "77d8ab4ed06fef1d256e53193f84f86cb522c983"
+      },
+      "model-00018-of-00018.safetensors": {
+        "size": 3392197344,
+        "sha256": "1d3479509e21494658f9b64d317f5ea8e55c4025d28c702d6c4d0b356ce8ea06",
+        "blobId": "a92b4073fc6a58ffc9334ac63360fc8d9cc50d33"
+      },
+      "model.safetensors.index.json": {
+        "size": 112216,
+        "sha256": null,
+        "blobId": "da35e3c564457dface7d138f0b6cac284ff8958c"
+      },
+      "preprocessor_config.json": {
+        "size": 390,
+        "sha256": null,
+        "blobId": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+      },
+      "tokenizer.json": {
+        "size": 12809320,
+        "sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "blobId": "9328ce9c41e80f6dd7bc2c66d8ae1fc93bf87440"
+      },
+      "tokenizer_config.json": {
+        "size": 9984,
+        "sha256": null,
+        "blobId": "35b5ec3afea617e41060511a1e5b49946e0a2a76"
+      },
+      "video_preprocessor_config.json": {
+        "size": 385,
+        "sha256": null,
+        "blobId": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+      },
+      "vocab.json": {
+        "size": 6722759,
+        "sha256": null,
+        "blobId": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+      }
+    }
+  },
+  "Molmo2-8B": {
+    "repository": "allenai/Molmo2-8B",
+    "revision": "e28fa28597e5ec5e0cca2201dd8ab33d48bc4a1b",
+    "manifest": {
+      ".gitattributes": {
+        "size": 1624,
+        "sha256": null,
+        "blobId": "5486abb4388190a1d0a85a5e2d3066020de8f637"
+      },
+      "README.md": {
+        "size": 16825,
+        "sha256": null,
+        "blobId": "da5208821ce9f69ed810e0404b7bbde6f3b88a29"
+      },
+      "added_tokens.json": {
+        "size": 9919,
+        "sha256": null,
+        "blobId": "58aa40de8e0aba2fbe9839c614ac68981d7cad30"
+      },
+      "chat_template.jinja": {
+        "size": 3169,
+        "sha256": null,
+        "blobId": "c1149ea803d36a1b379786becf193259356464b5"
+      },
+      "config.json": {
+        "size": 2541,
+        "sha256": null,
+        "blobId": "29b1fec50403dcfdc69df3e49571b269c8c8ba3b"
+      },
+      "configuration_molmo2.py": {
+        "size": 13906,
+        "sha256": null,
+        "blobId": "2f01a6a5a3bfa903202ca11f2558dfc46f7eb245"
+      },
+      "generation_config.json": {
+        "size": 117,
+        "sha256": null,
+        "blobId": "d72db99246d536c0a73892e4090c19644924053d"
+      },
+      "image_processing_molmo2.py": {
+        "size": 21116,
+        "sha256": null,
+        "blobId": "5b78fd8c1170aec613a616225ae553755733c2a4"
+      },
+      "merges.txt": {
+        "size": 1671853,
+        "sha256": null,
+        "blobId": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+      },
+      "model-00001-of-00008.safetensors": {
+        "size": 4974567112,
+        "sha256": "0e36bb1dd408569baa883ebdbff142d6d71ad9b2bcdb335c2d7c103ae8184aad",
+        "blobId": "78d0e68b06b712ca9a37c31efdc568b8b96897ba"
+      },
+      "model-00002-of-00008.safetensors": {
+        "size": 4630720272,
+        "sha256": "a148abecde4269be5b71362d1e2b8d8b7f3b59a8761565d3ca8f1472bf1d463b",
+        "blobId": "7bb2bc68af0271d370c887a96c262514021633c3"
+      },
+      "model-00003-of-00008.safetensors": {
+        "size": 4630720296,
+        "sha256": "7d4570c4a93212a62649fc205a4c1b894b58d69b32419686547be0f172a056c8",
+        "blobId": "60f6380d6e404628ff3f6b79ece67046b71a2e7b"
+      },
+      "model-00004-of-00008.safetensors": {
+        "size": 4630720320,
+        "sha256": "3c572605ad05b34b25d9ecd0f0af3bc7af9f59f2201c2425e1417841a0b82a0c",
+        "blobId": "93b1fd21d020a74d2c74f7431d913392db9dee2e"
+      },
+      "model-00005-of-00008.safetensors": {
+        "size": 4630720320,
+        "sha256": "844a285fc8c07677c48cd2066d2e6ed753eaa74bf2934dc905fa5e2f0ac1c0cf",
+        "blobId": "7e262b11bf822253beab71857504ae9f6f577386"
+      },
+      "model-00006-of-00008.safetensors": {
+        "size": 4630720320,
+        "sha256": "7537a5af433d4ce6373b065b96d8504b530875ef1b9becb3c558066f45c35499",
+        "blobId": "c49018d7f2fac95d7ae5616617be5fdd7efd3cc4"
+      },
+      "model-00007-of-00008.safetensors": {
+        "size": 4029422080,
+        "sha256": "fe4373ca73e9951d3f11a38a0344cc7772d7ead0152b43584779f4f728306f11",
+        "blobId": "90913907ddd92ada4d87923601c39e958ca08fa2"
+      },
+      "model-00008-of-00008.safetensors": {
+        "size": 2489319552,
+        "sha256": "0c2b1c96b4e41af8c8729e4d97e0f9d5039bec6f2fa39808bc7cfcb4b0ca55e0",
+        "blobId": "7ca4579ab494cd39aebf3400d29222ebc33154c7"
+      },
+      "model.safetensors.index.json": {
+        "size": 75780,
+        "sha256": null,
+        "blobId": "de30926e899f59eb96bb977a9438547aef709e5b"
+      },
+      "modeling_molmo2.py": {
+        "size": 71560,
+        "sha256": null,
+        "blobId": "42c194df545edbb38b79cdd0e6b42cba8896776b"
+      },
+      "molmo_2_logo_RGB.png": {
+        "size": 26676,
+        "sha256": null,
+        "blobId": "48956b67e54be779d56780a2add7de4c19919c78"
+      },
+      "preprocessor_config.json": {
+        "size": 555,
+        "sha256": null,
+        "blobId": "be5230df66d867d5234f7f3e3a3859d497dcc844"
+      },
+      "processing_molmo2.py": {
+        "size": 16627,
+        "sha256": null,
+        "blobId": "79e601819fdd203219fc5d0408dcf69612200ead"
+      },
+      "processor_config.json": {
+        "size": 301,
+        "sha256": null,
+        "blobId": "f6632eec8f85922b320bff78d65376f18af8d631"
+      },
+      "special_tokens_map.json": {
+        "size": 7908,
+        "sha256": null,
+        "blobId": "f015e65478029a6f452e433469feec6ade3e7040"
+      },
+      "tokenizer.json": {
+        "size": 11477017,
+        "sha256": "95e80901c901584f416b8fd4349fd60022774b89ba4377626511f0562cc599f7",
+        "blobId": "341a757d09eb8d6e0999aaf5e322b0dc4eed0a72"
+      },
+      "tokenizer_config.json": {
+        "size": 64389,
+        "sha256": null,
+        "blobId": "0b73a67fe680eda1e7726a3edbc4d86741d737fc"
+      },
+      "video_preprocessor_config.json": {
+        "size": 984,
+        "sha256": null,
+        "blobId": "4fd951126c70ebefe790d137d3999f0a88ad6bcd"
+      },
+      "video_processing_molmo2.py": {
+        "size": 37045,
+        "sha256": null,
+        "blobId": "3385ee99c139ee5f69fe06e1d2a99b9e33b002b9"
+      },
+      "vocab.json": {
+        "size": 2776833,
+        "sha256": null,
+        "blobId": "4783fe10ac3adce15ac8f358ef5462739852c569"
+      }
+    }
+  },
+  "Qwen3.8-27B-DFlash2": {
+    "repository": "z-lab/Qwen3.8-27B-DFlash2",
+    "revision": "50307d4c4cde6860d4eee73e2547cd786fe8e8a4",
+    "manifest": {
+      ".gitattributes": {
+        "size": 1581,
+        "sha256": null,
+        "blobId": "50bbb90c56f7da6c41ef378fa235a891daf5a238"
+      },
+      "README.md": {
+        "size": 5397,
+        "sha256": null,
+        "blobId": "1ee0eb2b2f81767f40521b61245211e5400b81bc"
+      },
+      "assets/dflash2-figure.png": {
+        "size": 286889,
+        "sha256": "6d8dcc9a9472bddb644c881fe83050b5343d09bf5ffb0912e5598e55fe671e99",
+        "blobId": "193b679a468160fbbd79815634125c46fd6fd403"
+      },
+      "config.json": {
+        "size": 1239,
+        "sha256": null,
+        "blobId": "79279cc5665bced6f3cdaa2095a2ffe819497b2e"
+      },
+      "model.safetensors": {
+        "size": 3848817896,
+        "sha256": "67fc76d68dc5a9415511a4f394ef744d67510cd20e93b37cc2cc7d28e4bab65c",
+        "blobId": "a988e2ea15d5cb6553f37a7f140304fb42fa8c10"
+      }
+    }
+  },
+  "siglip2-base-patch16-224": {
+    "repository": "google/siglip2-base-patch16-224",
+    "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+    "manifest": {
+      ".gitattributes": {
+        "size": 1570,
+        "sha256": null,
+        "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+      },
+      "README.md": {
+        "size": 3375,
+        "sha256": null,
+        "blobId": "51f163598c3995137b033afdde373bd25b0c6821"
+      },
+      "config.json": {
+        "size": 253,
+        "sha256": null,
+        "blobId": "c8cd2a20e58a738f44f267ae19f9568ff1095698"
+      },
+      "model.safetensors": {
+        "size": 1500800904,
+        "sha256": "612923381c76ec5a9bed335d1c48827e3f2e506ac31b044b63b2031fadee6a0b",
+        "blobId": "aff60bf4990ccd2fc9de54afb14d8bd3580cdf8a"
+      },
+      "preprocessor_config.json": {
+        "size": 394,
+        "sha256": null,
+        "blobId": "2e52d8e8492b5c496ae04c37bfa09760469fb18b"
+      },
+      "special_tokens_map.json": {
+        "size": 636,
+        "sha256": null,
+        "blobId": "8d6368f7e735fbe4781bf6e956b7c6ad0586df80"
+      },
+      "tokenizer.json": {
+        "size": 34363039,
+        "sha256": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322",
+        "blobId": "16d02f7b98cf1fe1ee9bf04143543b2f188f2788"
+      },
+      "tokenizer.model": {
+        "size": 4241003,
+        "sha256": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+        "blobId": "796efe9ab515c15e146ce7588e6d7b9b8134dbf8"
+      },
+      "tokenizer_config.json": {
+        "size": 47164,
+        "sha256": null,
+        "blobId": "d97c5412159422c3b56fbc99076b1dcc25dd7856"
+      }
+    }
+  },
+  "FastSAM-x.pt": {
+    "size": 144972346,
+    "sha256": "752cadc2828edb1cd4bc4f9eb587100631af06ea2108f4c9ed56df4755701e76"
+  }
+}

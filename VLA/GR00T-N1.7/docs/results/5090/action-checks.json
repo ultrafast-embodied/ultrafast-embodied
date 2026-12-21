@@ -1,0 +1,398 @@
+{
+  "prompts": {
+    "0": {
+      "tokens": 149,
+      "task": 0,
+      "prompt": "put both the alphabet soup and the tomato sauce in the basket",
+      "input": "held_frames",
+      "frames": [
+        "t00_i07_q00.npz",
+        "t00_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80504,
+          "relative_action": 0.014508545109454887,
+          "max_action": 0.028485983610153198,
+          "action_rmse": 0.006263593529946983,
+          "passed": true
+        },
+        {
+          "seed": 80505,
+          "relative_action": 0.09567470105970682,
+          "max_action": 0.1004922091960907,
+          "action_rmse": 0.03279898265912176,
+          "passed": false
+        }
+      ],
+      "passed": false
+    },
+    "1": {
+      "tokens": 149,
+      "task": 1,
+      "prompt": "put both the cream cheese box and the butter in the basket",
+      "input": "held_frames",
+      "frames": [
+        "t01_i07_q00.npz",
+        "t01_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80506,
+          "relative_action": 0.05958839919556402,
+          "max_action": 0.11260986328125,
+          "action_rmse": 0.02430981302346675,
+          "passed": false
+        },
+        {
+          "seed": 80507,
+          "relative_action": 0.03968996801004914,
+          "max_action": 0.054813921451568604,
+          "action_rmse": 0.013668749962679375,
+          "passed": true
+        }
+      ],
+      "passed": false
+    },
+    "2": {
+      "tokens": 149,
+      "task": 2,
+      "prompt": "turn on the stove and put the moka pot on it",
+      "input": "held_frames",
+      "frames": [
+        "t02_i07_q00.npz",
+        "t02_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80508,
+          "relative_action": 0.042074396799788444,
+          "max_action": 0.0604248046875,
+          "action_rmse": 0.01701556110288873,
+          "passed": true
+        },
+        {
+          "seed": 80509,
+          "relative_action": 0.08035954385697046,
+          "max_action": 0.0384521484375,
+          "action_rmse": 0.009029116226972538,
+          "passed": false
+        }
+      ],
+      "passed": false
+    },
+    "3": {
+      "tokens": 151,
+      "task": 3,
+      "prompt": "put the black bowl in the bottom drawer of the cabinet and close it",
+      "input": "held_frames",
+      "frames": [
+        "t03_i07_q00.npz",
+        "t03_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80510,
+          "relative_action": 0.024318760350915132,
+          "max_action": 0.0487518310546875,
+          "action_rmse": 0.009907685807864358,
+          "passed": true
+        },
+        {
+          "seed": 80511,
+          "relative_action": 0.01441099761664282,
+          "max_action": 0.017852783203125,
+          "action_rmse": 0.005856726130841228,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "4": {
+      "tokens": 156,
+      "task": 4,
+      "prompt": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      "input": "held_frames",
+      "frames": [
+        "t04_i07_q00.npz",
+        "t04_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80512,
+          "relative_action": 0.021793845449758018,
+          "max_action": 0.0348161980509758,
+          "action_rmse": 0.008474983582287465,
+          "passed": true
+        },
+        {
+          "seed": 80513,
+          "relative_action": 0.03083047687542565,
+          "max_action": 0.03986465930938721,
+          "action_rmse": 0.011376985071930665,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "5": {
+      "tokens": 152,
+      "task": 5,
+      "prompt": "pick up the book and place it in the back compartment of the caddy",
+      "input": "held_frames",
+      "frames": [
+        "t05_i07_q00.npz",
+        "t05_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80514,
+          "relative_action": 0.018031567742404078,
+          "max_action": 0.03021240234375,
+          "action_rmse": 0.007874617391132167,
+          "passed": true
+        },
+        {
+          "seed": 80515,
+          "relative_action": 0.027241981769250655,
+          "max_action": 0.03570556640625,
+          "action_rmse": 0.01101237562861349,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "6": {
+      "tokens": 155,
+      "task": 6,
+      "prompt": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      "input": "held_frames",
+      "frames": [
+        "t06_i07_q00.npz",
+        "t06_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80516,
+          "relative_action": 0.010841079909893163,
+          "max_action": 0.015825539827346802,
+          "action_rmse": 0.004580656362298006,
+          "passed": true
+        },
+        {
+          "seed": 80517,
+          "relative_action": 0.020657283008600022,
+          "max_action": 0.019932329654693604,
+          "action_rmse": 0.006637242616319682,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "7": {
+      "tokens": 150,
+      "task": 7,
+      "prompt": "put both the alphabet soup and the cream cheese box in the basket",
+      "input": "held_frames",
+      "frames": [
+        "t07_i07_q00.npz",
+        "t07_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80518,
+          "relative_action": 0.1518715255190099,
+          "max_action": 0.23895263671875,
+          "action_rmse": 0.06758091870274537,
+          "passed": false
+        },
+        {
+          "seed": 80519,
+          "relative_action": 0.01681745906494209,
+          "max_action": 0.019932329654693604,
+          "action_rmse": 0.005299740632472285,
+          "passed": true
+        }
+      ],
+      "passed": false
+    },
+    "8": {
+      "tokens": 145,
+      "task": 8,
+      "prompt": "put both moka pots on the stove",
+      "input": "held_frames",
+      "frames": [
+        "t08_i07_q00.npz",
+        "t08_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80520,
+          "relative_action": 0.032797790105815454,
+          "max_action": 0.039825439453125,
+          "action_rmse": 0.013554803786110604,
+          "passed": true
+        },
+        {
+          "seed": 80521,
+          "relative_action": 0.010175057550229072,
+          "max_action": 0.016610294580459595,
+          "action_rmse": 0.0041897067256778985,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "9": {
+      "tokens": 149,
+      "task": 9,
+      "prompt": "put the yellow and white mug in the microwave and close it",
+      "input": "held_frames",
+      "frames": [
+        "t09_i07_q00.npz",
+        "t09_i07_q08.npz"
+      ],
+      "thresholds": {
+        "relative_action": 0.05,
+        "max_action": 0.1,
+        "action_rmse": 0.025
+      },
+      "checks": [
+        {
+          "seed": 80522,
+          "relative_action": 0.030144602635354963,
+          "max_action": 0.0506417378783226,
+          "action_rmse": 0.013057003661267181,
+          "passed": true
+        },
+        {
+          "seed": 80523,
+          "relative_action": 0.03799053476414461,
+          "max_action": 0.1484375,
+          "action_rmse": 0.015509887735661173,
+          "passed": false
+        }
+      ],
+      "passed": false
+    }
+  },
+  "passed": false,
+  "input": "held_frames",
+  "frames_checked": 20,
+  "frames_passed": 15,
+  "failures": [
+    {
+      "task": 0,
+      "frame": "t00_i07_q08.npz",
+      "seed": 80505,
+      "relative_action": 0.09567470105970682,
+      "max_action": 0.1004922091960907,
+      "action_rmse": 0.03279898265912176,
+      "passed": false
+    },
+    {
+      "task": 1,
+      "frame": "t01_i07_q00.npz",
+      "seed": 80506,
+      "relative_action": 0.05958839919556402,
+      "max_action": 0.11260986328125,
+      "action_rmse": 0.02430981302346675,
+      "passed": false
+    },
+    {
+      "task": 2,
+      "frame": "t02_i07_q08.npz",
+      "seed": 80509,
+      "relative_action": 0.08035954385697046,
+      "max_action": 0.0384521484375,
+      "action_rmse": 0.009029116226972538,
+      "passed": false
+    },
+    {
+      "task": 7,
+      "frame": "t07_i07_q00.npz",
+      "seed": 80518,
+      "relative_action": 0.1518715255190099,
+      "max_action": 0.23895263671875,
+      "action_rmse": 0.06758091870274537,
+      "passed": false
+    },
+    {
+      "task": 9,
+      "frame": "t09_i07_q08.npz",
+      "seed": 80523,
+      "relative_action": 0.03799053476414461,
+      "max_action": 0.1484375,
+      "action_rmse": 0.015509887735661173,
+      "passed": false
+    }
+  ],
+  "reference": "Isaac-GR00T BF16 Eager",
+  "model": "GR00T-N1.7-LIBERO",
+  "isaac": "c56f54128d92f743889b7e4cecfc1ceafd88739e",
+  "variant": "5090_best",
+  "tensorrt_execution": {
+    "export_task": 0,
+    "optimized_length": 149,
+    "shared_engine_sets": 1,
+    "frames": 20,
+    "tokens_by_task": [
+      149,
+      149,
+      149,
+      151,
+      156,
+      152,
+      155,
+      150,
+      145,
+      149
+    ],
+    "action_graph_fallbacks": 0
+  }
+}

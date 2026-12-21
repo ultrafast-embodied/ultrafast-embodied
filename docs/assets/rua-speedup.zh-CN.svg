@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 179" width="1000" height="179" role="img" aria-labelledby="title description" xml:lang="zh-CN">
+  <title id="title">RUA · Lento 1.0 · 平均动作间隔</title>
+  <desc id="description">8 张 A800 上，Lento 官方版（vLLM）的平均动作间隔为 1,594.5 ms，UltraFast 为 778.1 ms，加速 2.05 倍。动作间隔含相机采集，不含动作执行。</desc>
+  <defs>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums;fill:#192536}
+      .paper{fill:#fff}.outline{stroke:#d4deea}.line{stroke:#dce4ed}.tint{fill:#effaf7}
+      .title{font-size:22px;font-weight:700}.legend{font-size:16px;fill:#445164}
+      .hardware,.engine,.total{font-size:18px;font-weight:600}.detail{font-size:16px;fill:#556375}
+      .engine,.total{font-size:17px}.em,.top{fill:#007e71}
+      .factor{font:italic 44px Georgia,"Times New Roman",serif;letter-spacing:-1.5px}
+      .column{font-size:17px;font-weight:600}
+      .num{font-size:14px;font-weight:600;fill:#112237}.white{fill:#fff}
+      .m-ink{stroke:#152538}.m-blue,.m-joint{stroke:#007e71}.m-joint{fill:white}.m-spark{fill:#f5b301}
+      @media(prefers-color-scheme:dark){
+        .paper{fill:#10151d}.outline{stroke:#394352}.line{stroke:#334050}.tint{fill:#103030}
+        text{fill:#e8edf5}.legend,.detail{fill:#bbc7d6}.em,.top{fill:#47d6c1}
+        .m-ink{stroke:#e8edf5}.m-blue,.m-joint{stroke:#47d6c1}.m-joint{fill:#10151d}
+      }
+    </style>
+    <clipPath id="panel"><rect x="0.5" y="0.5" width="999" height="178" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1000" height="179" class="paper"/>
+    <rect width="1000" height="4" class="top"/>
+    <rect x="849" y="4" width="151" height="175" class="tint"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="178" rx="17" class="outline" fill="none"/>
+  <path class="line" d="M0 68H1000 M849 5V178"/>
+  <g transform="translate(21 20) scale(1.03)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path class="m-ink" d="M5 27.2h12.5" stroke-width="3"/>
+      <path class="m-ink" d="M11.2 26.6L13.4 15.8" stroke-width="3.5"/>
+      <path class="m-blue" d="M13.4 15.8L22 11.1" stroke-width="3.5"/>
+      <path class="m-blue" d="M23.8 8.6l3.1-1.5M24.5 13.8l3.3.7" stroke-width="2.4"/>
+    </g>
+    <circle class="m-joint" cx="13.4" cy="15.8" r="2.5" stroke-width="1.8"/>
+    <path class="m-spark" d="M26.6 0.6c.45 2.5 1.25 3.3 3.75 3.75-2.5.45-3.3 1.25-3.75 3.75-.45-2.5-1.25-3.3-3.75-3.75 2.5-.45 3.3-1.25 3.75-3.75z"/>
+  </g>
+  <text x="64" y="43" class="title">平均动作间隔</text>
+  <text x="923" y="42" class="column em" text-anchor="middle">加速比</text>
+  <rect x="276" y="30" width="13" height="13" rx="3" fill="#0b625a"/>
+  <text x="296" y="42" class="legend">规划推理</text>
+  <rect x="405" y="30" width="13" height="13" rx="3" fill="#62cbbb"/>
+  <text x="425" y="42" class="legend">等待观察器</text>
+  <rect x="541" y="30" width="13" height="13" rx="3" fill="#f0ae45"/>
+  <text x="561" y="42" class="legend">输入与动作准备</text>
+  <rect x="691" y="30" width="13" height="13" rx="3" fill="#b3c1d4"/>
+  <text x="711" y="42" class="legend">其他（含采集）</text>
+  <g>
+    <text x="26" y="117.5" class="hardware">8 × A800</text>
+    <text x="26" y="141.5" class="detail">BF16 · TP8</text>
+    <text x="923" y="138.5" text-anchor="middle" class="factor em">2.05×</text>
+    <text x="155" y="109.5" class="engine">Lento (vLLM)</text>
+    <clipPath id="bar00"><rect x="311" y="89.5" width="409" height="28" rx="5"/></clipPath>
+    <g clip-path="url(#bar00)">
+      <rect x="311" y="89.5" width="226.98" height="28" fill="#0b625a"/>
+      <rect x="537.98" y="89.5" width="40.775" height="28" fill="#62cbbb"/>
+      <rect x="578.755" y="89.5" width="39.359" height="28" fill="#f0ae45"/>
+      <rect x="618.114" y="89.5" width="101.886" height="28" fill="#b3c1d4"/>
+    </g>
+    <text x="424.49" y="108.5" text-anchor="middle" class="num white">885</text>
+    <text x="558.367" y="108.5" text-anchor="middle" class="num">159</text>
+    <text x="598.434" y="108.5" text-anchor="middle" class="num">153</text>
+    <text x="669.057" y="108.5" text-anchor="middle" class="num">397</text>
+    <text x="732" y="109.5" class="total">1,594.5 ms</text>
+    <text x="155" y="149.5" class="engine em">UltraFast</text>
+    <clipPath id="bar01"><rect x="311" y="129.5" width="199.582" height="28" rx="5"/></clipPath>
+    <g clip-path="url(#bar01)">
+      <rect x="311" y="129.5" width="63.722" height="28" fill="#0b625a"/>
+      <rect x="374.722" y="129.5" width="23.998" height="28" fill="#62cbbb"/>
+      <rect x="398.72" y="129.5" width="31.343" height="28" fill="#f0ae45"/>
+      <rect x="430.063" y="129.5" width="80.519" height="28" fill="#b3c1d4"/>
+    </g>
+    <text x="342.861" y="148.5" text-anchor="middle" class="num white">248</text>
+    <text x="386.721" y="148.5" text-anchor="middle" class="num">94</text>
+    <text x="414.391" y="148.5" text-anchor="middle" class="num">122</text>
+    <text x="470.323" y="148.5" text-anchor="middle" class="num">314</text>
+    <text x="522.582" y="149.5" class="total em">778.1 ms</text>
+  </g>
+</svg>

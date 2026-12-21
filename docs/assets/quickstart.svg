@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="28" viewBox="0 0 184 28" role="img" aria-labelledby="title">
+  <title id="title">Docs · Quickstart</title>
+  <path fill="#555" d="M0 0h75v28H0z"/>
+  <path fill="#409474" d="M75 0h109v28H75z"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10.5 7.8q2.8-1 5.5.4 2.7-1.4 5.5-.4v12q-2.8-1-5.5.4-2.7-1.4-5.5-.4zM16 8.2v12"/>
+    <path stroke-width=".8" d="M12 10l2.6.4m-2.6 2 2.6.4m-2.6 2 2.6.4m2.8-4.8L20 10m-2.6 2.8 2.6-.4m-2.6 2.8 2.6-.4"/>
+  </g>
+  <g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="10" letter-spacing="1" text-anchor="middle">
+    <text x="46.5" y="17.5" textLength="33" lengthAdjust="spacingAndGlyphs">DOCS</text>
+    <text x="129.5" y="17.5" font-weight="700" textLength="85" lengthAdjust="spacingAndGlyphs">QUICKSTART</text>
+  </g>
+</svg>

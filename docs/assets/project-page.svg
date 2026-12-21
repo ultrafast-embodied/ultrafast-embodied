@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="28" viewBox="0 0 218 28" role="img" aria-labelledby="title">
+  <title id="title">Website · Project Page</title>
+  <path fill="#555" d="M0 0h96v28H0z"/>
+  <path fill="#3854e6" d="M96 0h122v28H96z"/>
+  <g transform="translate(16 14)">
+    <circle r="7" fill="#fff"/>
+    <g fill="none" stroke="#555" stroke-width=".7">
+      <circle r="3"/>
+      <path d="M0-3h6.5M2.6 1.5l-3.25 5.63M-2.6 1.5l-3.25-5.63"/>
+    </g>
+  </g>
+  <g fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="10" letter-spacing="1" text-anchor="middle">
+    <text x="57.5" y="17.5" textLength="55" lengthAdjust="spacingAndGlyphs">WEBSITE</text>
+    <text x="157" y="17.5" font-weight="700" textLength="98" lengthAdjust="spacingAndGlyphs">PROJECT PAGE</text>
+  </g>
+</svg>

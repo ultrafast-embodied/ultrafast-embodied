@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+
+# Local run outputs and logs.
+logs/
+/checkpoints/
+/tmp/
+
+uv.lock
+
+# Documentation build artifacts and local environment.
+.docs-venv/
+docs/build/
+
+build/
+dist/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.claude/settings.json
+.venv/
+.venv-*/
+/.ruainfer/
+
+# Compiled CUDA / C++ extensions.
+*.so
+*.o
+*.cu.o

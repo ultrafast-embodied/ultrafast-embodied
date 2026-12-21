@@ -1,0 +1,161 @@
+{
+  "variant": "4090_best",
+  "reference": "Independent eager policy",
+  "limits": "../../../RTX-4090/tests/limits.json",
+  "timing_seeds": {
+    "total": 20,
+    "all_checks_passed": 20,
+    "pooled": true,
+    "decoded_actions_passed": 20,
+    "max_vl_relative_error": 0.03884217772548067,
+    "first_noise_seed": 80504,
+    "outliers": []
+  },
+  "random_resets": {
+    "protocol": "Two sets of four resets per task. Ten settling steps each, then eight eager-policy actions on the last two resets. Seeds advance in task order.",
+    "total": 80,
+    "decoded_actions_passed": 80,
+    "all_checks_passed": 57,
+    "failed_metric": "prefill_vl",
+    "limit": 0.04,
+    "sets": [
+      {
+        "total": 40,
+        "all_checks_passed": 29,
+        "pooled": true,
+        "decoded_actions_passed": 40,
+        "max_vl_relative_error": 0.04855826446150464,
+        "first_reset_seed": 314159000,
+        "first_noise_seed": 314159200,
+        "outliers": [
+          {
+            "task": 1,
+            "noise_seed": 314159206,
+            "vl_relative_error": 0.04075922431792631
+          },
+          {
+            "task": 2,
+            "noise_seed": 314159208,
+            "vl_relative_error": 0.04855826446150464
+          },
+          {
+            "task": 2,
+            "noise_seed": 314159209,
+            "vl_relative_error": 0.041574699410172423
+          },
+          {
+            "task": 2,
+            "noise_seed": 314159210,
+            "vl_relative_error": 0.04639358504887018
+          },
+          {
+            "task": 3,
+            "noise_seed": 314159215,
+            "vl_relative_error": 0.04223759851705354
+          },
+          {
+            "task": 4,
+            "noise_seed": 314159217,
+            "vl_relative_error": 0.041600006353811385
+          },
+          {
+            "task": 5,
+            "noise_seed": 314159220,
+            "vl_relative_error": 0.04023651340304127
+          },
+          {
+            "task": 6,
+            "noise_seed": 314159226,
+            "vl_relative_error": 0.042008473583514276
+          },
+          {
+            "task": 6,
+            "noise_seed": 314159227,
+            "vl_relative_error": 0.04708970925635207
+          },
+          {
+            "task": 8,
+            "noise_seed": 314159233,
+            "vl_relative_error": 0.042487950801162216
+          },
+          {
+            "task": 9,
+            "noise_seed": 314159237,
+            "vl_relative_error": 0.04086284707319175
+          }
+        ]
+      },
+      {
+        "total": 40,
+        "all_checks_passed": 28,
+        "pooled": true,
+        "decoded_actions_passed": 40,
+        "max_vl_relative_error": 0.058959303042548955,
+        "first_reset_seed": 64820100,
+        "first_noise_seed": 64820300,
+        "outliers": [
+          {
+            "task": 2,
+            "noise_seed": 64820308,
+            "vl_relative_error": 0.04456656870354303
+          },
+          {
+            "task": 2,
+            "noise_seed": 64820310,
+            "vl_relative_error": 0.04672027398117742
+          },
+          {
+            "task": 2,
+            "noise_seed": 64820311,
+            "vl_relative_error": 0.04119148768669204
+          },
+          {
+            "task": 3,
+            "noise_seed": 64820314,
+            "vl_relative_error": 0.058959303042548955
+          },
+          {
+            "task": 4,
+            "noise_seed": 64820317,
+            "vl_relative_error": 0.04215526761472592
+          },
+          {
+            "task": 5,
+            "noise_seed": 64820320,
+            "vl_relative_error": 0.04149612379310181
+          },
+          {
+            "task": 6,
+            "noise_seed": 64820326,
+            "vl_relative_error": 0.043108078250980064
+          },
+          {
+            "task": 6,
+            "noise_seed": 64820327,
+            "vl_relative_error": 0.040423520267765786
+          },
+          {
+            "task": 8,
+            "noise_seed": 64820332,
+            "vl_relative_error": 0.041739007726785814
+          },
+          {
+            "task": 8,
+            "noise_seed": 64820333,
+            "vl_relative_error": 0.0461482555014073
+          },
+          {
+            "task": 8,
+            "noise_seed": 64820334,
+            "vl_relative_error": 0.0483272015884132
+          },
+          {
+            "task": 9,
+            "noise_seed": 64820336,
+            "vl_relative_error": 0.043753050579957334
+          }
+        ]
+      }
+    ]
+  }
+}

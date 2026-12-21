@@ -1,0 +1,130 @@
+# Lento preset for 8x NVIDIA H100 (SM90) with opt-in Hopper fused kernels.
+name: lento
+
+gateway:
+  host: 127.0.0.1
+  port: 8080
+
+endpoints:
+  qwen27b:
+    api: openai
+    backend: vllm
+    model: Qwen/Qwen3.8-27B
+    host: 127.0.0.1
+    port: 26793
+    gpus: [0, 1, 2, 3, 4, 5, 6, 7]
+    tp: 8
+    gpu_memory_utilization: 0.55
+    max_model_len: 65536
+    max_num_seqs: 8
+    max_num_batched_tokens: 32768
+    dtype: bfloat16
+    enable_prefix_caching: true
+    enable_cuda_graph: true
+    speculative:
+      enabled: true
+      method: mtp
+      num_tokens: 5
+    quantization:
+      kv_cache_dtype: bfloat16
+    plugins:
+      - name: hopper_fused
+        options:
+          fused_gdn_mtp: true
+          gdn_splitv: true
+          cache_gemma_norm: true
+          fused_qk_mrope_gate: true
+          fused_mtp_pre_fc: true
+    capabilities:
+      - chat_completions
+      - tool_calling
+      - vision
+      - kv_eviction
+    args:
+      attention_backend: FLASH_ATTN
+      cudagraph_mode: FULL_AND_PIECEWISE
+      cudagraph_mm_encoder: true
+      async_scheduling: true
+      use_v2_model_runner: true
+      allowed_local_media_path: /dev/shm/ruainfer/media
+      tool_call_parser: qwen3_coder
+      reasoning_parser: qwen3
+      mamba_cache_mode: align
+    env:
+      OMP_NUM_THREADS: "1"
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+
+  molmo:
+    api: grounder
+    backend: role_worker
+    adapter: molmo
+    runtime: vllm
+    model: allenai/Molmo2-8B
+    host: 127.0.0.1
+    port: 28320
+    gpus: [6]
+    tp: 1
+    gpu_memory_utilization: 0.26
+    max_model_len: 4096
+    max_num_seqs: 16
+    dtype: bfloat16
+    enable_cuda_graph: true
+    speculative:
+      enabled: true
+      method: point_ngram
+      num_tokens: 7
+      prompt_lookup_min: 2
+      prompt_lookup_max: 3
+    plugins:
+      - molmo_point_ngram
+    capabilities:
+      - ground
+      - ground_surface
+      - verify
+      - point_xy
+    options:
+      max_crops: 6
+      mm_encoder_cudagraph: true
+      compile_mm_encoder: false
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: "1"
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+
+  fastseg:
+    api: segmenter
+    backend: role_worker
+    adapter: fast_perception
+    runtime: torch
+    model: FastSAM-x+SigLIP2
+    host: 127.0.0.1
+    port: 29324
+    gpus: [7]
+    tp: 1
+    gpu_memory_utilization: 0.08
+    max_model_len: 64
+    max_num_seqs: 64
+    dtype: bfloat16
+    enable_prefix_caching: false
+    enable_cuda_graph: true
+    capabilities:
+      - perceive
+      - segment
+      - category_batch
+      - mask_rle
+    options:
+      detector_checkpoint: /path/to/models/FastSAM-x.pt
+      matcher_checkpoint: google/siglip2-base-patch16-224
+      detector_dtype: fp16
+      prompt_mode: sam3_replace
+      fastsam_cudagraph: true
+      siglip_cudagraph: true
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: "1"
+
+roles:
+  planner: qwen27b
+  observer: qwen27b
+  grounder: molmo
+  segmenter: fastseg

@@ -1,0 +1,395 @@
+{
+  "source": "GR00T N1.7 on RTX 5090. Ours is 5090_best.",
+  "latency": {
+    "processor": "LIBERO_PANDA",
+    "gpu": "RTX 5090",
+    "clock_lock": false,
+    "reported_power_w": 575,
+    "cpu_compute_threads": 1,
+    "batch_size": 1,
+    "cameras": 2,
+    "frames_per_camera": 1,
+    "resolution": [
+      256,
+      256
+    ],
+    "denoising_steps": 4,
+    "inputs": "Two bundled held frames per prompt, four fixed noise seeds, CPU observations to decoded FP32 actions on CPU",
+    "sequence_lengths": [
+      149,
+      155
+    ],
+    "aggregation": "Median of three process P50s per length, then equal weight for 149 and 155 tokens. Unmarked CPU timing and separate GPU interval timing.",
+    "processes_per_length": 3,
+    "warmups_per_process": 30,
+    "timed_calls_per_process": 200,
+    "implementations": {
+      "TensorRT Optimized": "Official unquantized optimized path, FP32 ViT and predominantly BF16 elsewhere.",
+      "FlashRT NVFP4": "Full model adaptation with 24 ViT layers, DeepStack, main merger, FP8 backbone, NVFP4 DiT and PDL enabled.",
+      "Ours": "FP8 backbone, NVFP4 main DiT projections and PDL enabled.",
+      "PyTorch CUDA Graph": "BF16 PyTorch model replay with fixed text and layout, CPU processor and action decoding.",
+      "PyTorch Eager": "Isaac-GR00T Gr00tPolicy, BF16 eager."
+    },
+    "results": {
+      "PyTorch Eager": {
+        "cpu_to_cpu_ms": 125.4972,
+        "gpu_model_ms": 123.0708,
+        "e2e_speedup_of_ours": 26.58,
+        "gpu_speedup_of_ours": 26.59
+      },
+      "PyTorch CUDA Graph": {
+        "cpu_to_cpu_ms": 27.6729,
+        "gpu_model_ms": 24.2404,
+        "e2e_speedup_of_ours": 5.86,
+        "gpu_speedup_of_ours": 5.24
+      },
+      "TensorRT Optimized": {
+        "cpu_to_cpu_ms": 23.7355,
+        "gpu_model_ms": 19.1566,
+        "e2e_speedup_of_ours": 5.03,
+        "gpu_speedup_of_ours": 4.14
+      },
+      "FlashRT NVFP4": {
+        "cpu_to_cpu_ms": 11.6412,
+        "gpu_model_ms": 7.8968,
+        "e2e_speedup_of_ours": 2.47,
+        "gpu_speedup_of_ours": 1.71
+      },
+      "Ours": {
+        "cpu_to_cpu_ms": 4.7207,
+        "gpu_model_ms": 4.6281,
+        "e2e_speedup_of_ours": 1.0,
+        "gpu_speedup_of_ours": 1.0
+      }
+    },
+    "per_length_ms": {
+      "149": {
+        "5090_best": {
+          "cpu": 4.7191755,
+          "marked_cpu": 4.722070499999999,
+          "model": 4.6264,
+          "outside_model": 0.09656149999999952
+        },
+        "flashrt_nvfp4": {
+          "cpu": 11.744972,
+          "marked_cpu": 11.375766,
+          "model": 7.888736,
+          "outside_model": 3.4945445
+        },
+        "pytorch_eager": {
+          "cpu": 128.4312425,
+          "marked_cpu": 127.52118100000001,
+          "model": 122.881952,
+          "outside_model": 4.719089000000004
+        },
+        "trt_optimized": {
+          "cpu": 23.796683,
+          "marked_cpu": 23.9421645,
+          "model": 19.30088,
+          "outside_model": 4.568695499999999
+        },
+        "pytorch_graph": {
+          "cpu": 27.4081795,
+          "marked_cpu": 27.398888,
+          "model": 24.222256,
+          "outside_model": 3.1807485000000018
+        }
+      },
+      "155": {
+        "5090_best": {
+          "cpu": 4.722261,
+          "marked_cpu": 4.72905,
+          "model": 4.629872000000001,
+          "outside_model": 0.09886450000000035
+        },
+        "flashrt_nvfp4": {
+          "cpu": 11.537361,
+          "marked_cpu": 11.568871,
+          "model": 7.904816,
+          "outside_model": 3.6672660000000006
+        },
+        "pytorch_eager": {
+          "cpu": 122.563084,
+          "marked_cpu": 127.99228600000001,
+          "model": 123.259728,
+          "outside_model": 4.6816505000000035
+        },
+        "trt_optimized": {
+          "cpu": 23.674409,
+          "marked_cpu": 23.104998000000002,
+          "model": 19.012287999999998,
+          "outside_model": 4.1067885
+        },
+        "pytorch_graph": {
+          "cpu": 27.93761,
+          "marked_cpu": 27.89931,
+          "model": 24.258560000000003,
+          "outside_model": 3.6373630000000006
+        }
+      }
+    }
+  },
+  "closed_loop": {
+    "suite": "libero_10",
+    "total": 500,
+    "successes": 447,
+    "success_rate": 0.894,
+    "model": "GR00T-N1.7-LIBERO",
+    "model_revision": "658540327860f93dd2cb9c1ed3e3b10fb792a0eb",
+    "calibration_sha256": "418cc42eec6d7d6847c8a1743402d248a41822a6cbf17b166783be430303fe27",
+    "successes_by_task": {
+      "0": 47,
+      "1": 50,
+      "2": 49,
+      "3": 48,
+      "4": 41,
+      "5": 46,
+      "6": 45,
+      "7": 46,
+      "8": 33,
+      "9": 42
+    }
+  },
+  "block_profile_ms": {
+    "mean": {
+      "5090_best": {
+        "marked_cpu": 4.75192575,
+        "model": 4.647432,
+        "PRE": 0.006528,
+        "KVp": 0.015151999999999999,
+        "KV": 1.264696,
+        "KVm": 0.032344,
+        "KT": 0.943264,
+        "KP": 0.380096,
+        "KE": 0.10100799999999999,
+        "DiT": 1.952368,
+        "KO": 0.054136,
+        "KU": 0.006992,
+        "POST": 0.001568,
+        "other_model": 0.4863679999999999,
+        "outside_model": 0.10205900000000012,
+        "outside_pre_post_model": 0.09393300000000011
+      },
+      "flashrt_nvfp4": {
+        "marked_cpu": 11.940163,
+        "model": 7.929952,
+        "PRE": 3.416455,
+        "KVp": 0.016544,
+        "KV": 1.7465039999999998,
+        "KVm": 0.053616,
+        "KT": 1.53572,
+        "KP": 0.512912,
+        "KE": 0.120592,
+        "DiT": 3.755248,
+        "KO": 0.07708799999999999,
+        "KU": 0.004992,
+        "POST": 0.134773,
+        "other_model": 0.8900160000000004,
+        "outside_model": 4.015611,
+        "outside_pre_post_model": 0.45383025000000005
+      },
+      "pytorch_graph": {
+        "marked_cpu": 27.5470815,
+        "model": 24.263952,
+        "PRE": 2.8606610000000003,
+        "KVp": 0.177832,
+        "KV": 4.385272,
+        "KVm": 0.07253599999999999,
+        "KT": 4.2184,
+        "KP": 0.734584,
+        "KE": 0.409104,
+        "DiT": 14.03336,
+        "KO": 0.20104,
+        "KU": 0.014688,
+        "POST": 0.10884775,
+        "other_model": 1.6276719999999996,
+        "outside_model": 3.2857395,
+        "outside_pre_post_model": 0.3133872499999998
+      }
+    },
+    "per_length": {
+      "149": {
+        "5090_best": {
+          "marked_cpu": 4.755336,
+          "model": 4.644448,
+          "PRE": 0.006528,
+          "KVp": 0.015168,
+          "KV": 1.264288,
+          "KVm": 0.03232,
+          "KT": 0.94248,
+          "KP": 0.379872,
+          "KE": 0.10115199999999999,
+          "DiT": 1.950816,
+          "KO": 0.054223999999999994,
+          "KU": 0.007008,
+          "POST": 0.001568,
+          "other_model": 0.4861599999999999,
+          "outside_model": 0.10649100000000011,
+          "outside_pre_post_model": 0.09837950000000013
+        },
+        "flashrt_nvfp4": {
+          "marked_cpu": 12.2649465,
+          "model": 7.928464,
+          "PRE": 3.698238,
+          "KVp": 0.016576,
+          "KV": 1.745264,
+          "KVm": 0.053824,
+          "KT": 1.5349599999999999,
+          "KP": 0.512544,
+          "KE": 0.12064,
+          "DiT": 3.747776,
+          "KO": 0.077392,
+          "KU": 0.004992,
+          "POST": 0.1586755,
+          "other_model": 0.8981920000000003,
+          "outside_model": 4.339689,
+          "outside_pre_post_model": 0.4752970000000002
+        },
+        "pytorch_graph": {
+          "marked_cpu": 27.549039,
+          "model": 24.24896,
+          "PRE": 2.8714560000000002,
+          "KVp": 0.177952,
+          "KV": 4.386384,
+          "KVm": 0.072512,
+          "KT": 4.212496,
+          "KP": 0.7289760000000001,
+          "KE": 0.40912,
+          "DiT": 14.028864,
+          "KO": 0.20096,
+          "KU": 0.014912,
+          "POST": 0.108865,
+          "other_model": 1.6222079999999988,
+          "outside_model": 3.304345999999999,
+          "outside_pre_post_model": 0.3134100000000004
+        }
+      },
+      "155": {
+        "5090_best": {
+          "marked_cpu": 4.7485155,
+          "model": 4.650416,
+          "PRE": 0.006528,
+          "KVp": 0.015136,
+          "KV": 1.265104,
+          "KVm": 0.032368,
+          "KT": 0.944048,
+          "KP": 0.38032,
+          "KE": 0.100864,
+          "DiT": 1.95392,
+          "KO": 0.054048,
+          "KU": 0.006976,
+          "POST": 0.001568,
+          "other_model": 0.4865759999999999,
+          "outside_model": 0.09762700000000013,
+          "outside_pre_post_model": 0.0894865000000001
+        },
+        "flashrt_nvfp4": {
+          "marked_cpu": 11.6153795,
+          "model": 7.93144,
+          "PRE": 3.134672,
+          "KVp": 0.016512,
+          "KV": 1.747744,
+          "KVm": 0.053408,
+          "KT": 1.53648,
+          "KP": 0.51328,
+          "KE": 0.120544,
+          "DiT": 3.76272,
+          "KO": 0.07678399999999999,
+          "KU": 0.004992,
+          "POST": 0.1108705,
+          "other_model": 0.8818400000000004,
+          "outside_model": 3.6915329999999993,
+          "outside_pre_post_model": 0.4323634999999999
+        },
+        "pytorch_graph": {
+          "marked_cpu": 27.545124,
+          "model": 24.278944,
+          "PRE": 2.849866,
+          "KVp": 0.17771199999999998,
+          "KV": 4.38416,
+          "KVm": 0.07256,
+          "KT": 4.224304,
+          "KP": 0.740192,
+          "KE": 0.409088,
+          "DiT": 14.037856,
+          "KO": 0.20112,
+          "KU": 0.014464,
+          "POST": 0.1088305,
+          "other_model": 1.6331360000000004,
+          "outside_model": 3.267133000000001,
+          "outside_pre_post_model": 0.31336449999999916
+        }
+      }
+    }
+  },
+  "microbenchmarks": {
+    "units": {
+      "fp8": "TFLOPS",
+      "nvfp4": "TFLOPS",
+      "dram": "GB/s",
+      "l2": "GB/s"
+    },
+    "median_of_peaks": {
+      "fp8": 506.107506,
+      "nvfp4": 1989.161938,
+      "dram": 1691.8805,
+      "l2": 5548.021000000001
+    },
+    "repeat_median_of_peaks": {
+      "fp8": 506.339631,
+      "nvfp4": 1991.013412,
+      "dram": 1692.414,
+      "l2": 5618.626
+    }
+  },
+  "environment": {
+    "driver": "595.112.13",
+    "nvcc": "13.0.88",
+    "packages": {
+      "torch": "2.9.0+cu128",
+      "torchvision": "0.24.0+cu128",
+      "triton": "3.5.0",
+      "transformers": "4.57.3",
+      "numpy": "1.26.4",
+      "flash-attn": "2.8.3",
+      "tensorrt-cu12": "10.15.1.29",
+      "onnx": "1.19.1",
+      "onnxscript": "0.7.0"
+    },
+    "isaac": "c56f54128d92f743889b7e4cecfc1ceafd88739e",
+    "cosmos": "9ce19a195e423419c349abfc86fd07178b230561",
+    "flashrt": "f0653da8ed18505d2bd2177c78f9eac6cb6626ee",
+    "cutlass": "da5e086dab31d63815acafdac9a9c5893b1c69e2"
+  },
+  "checks": {
+    "model": "GR00T-N1.7-LIBERO",
+    "reference": "Isaac-GR00T BF16 Eager",
+    "paired_cases": 20,
+    "frames_passed": 15,
+    "thresholds": {
+      "relative_action": 0.05,
+      "max_action": 0.1,
+      "action_rmse": 0.025
+    },
+    "report": "action-checks.json",
+    "tensorrt_execution": {
+      "export_task": 0,
+      "optimized_length": 149,
+      "shared_engine_sets": 1,
+      "frames": 20,
+      "tokens_by_task": [
+        149,
+        149,
+        149,
+        151,
+        156,
+        152,
+        155,
+        150,
+        145,
+        149
+      ],
+      "action_graph_fallbacks": 0
+    }
+  }
+}

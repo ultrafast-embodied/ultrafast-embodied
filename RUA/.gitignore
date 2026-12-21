@@ -1,0 +1,26 @@
+/.vla/
+/runs/
+/models/
+/libero-assets/
+/Lento-1.0/.vla/
+/Lento-1.0/runs/
+/Lento-1.0/models/
+/Lento-1.0/libero-assets/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.so
+.venv/
+.venv-*/
+*.nsys-rep
+*.sqlite
+*.log
+*.swp
+.DS_Store
+.env
+
+# Published setup guide, overview and model manifest.
+/Lento-1.0/docs/*
+!/Lento-1.0/docs/QUICKSTART.md
+!/Lento-1.0/docs/overview.zh-CN.md
+!/Lento-1.0/docs/models.json

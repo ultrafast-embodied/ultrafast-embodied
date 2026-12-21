@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="34" viewBox="0 0 68 34" role="img" aria-labelledby="label">
+  <title id="label">RUA</title>
+  <style>
+    svg{color:#006f66}
+    .tab{fill:#f6f8fb;stroke:#dce3ee}
+    @media(prefers-color-scheme:dark){
+      svg{color:#69dec7}
+      .tab{fill:#161e2a;stroke:#344155}
+    }
+  </style>
+  <rect class="tab" x=".5" y=".5" width="67" height="33" rx="8"/>
+  <g transform="translate(6 8) scale(.75)" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 21h11M8 21l2-7m2-4 5-3m2-2 2-2m-1 6 2 .5"/><circle cx="10.5" cy="12" r="2.7"/><circle cx="18" cy="6" r="1.5"/></g>
+  <text x="46.5" y="22" text-anchor="middle" fill="currentColor" font-family="Inter,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="15" font-weight="700">RUA</text>
+</svg>

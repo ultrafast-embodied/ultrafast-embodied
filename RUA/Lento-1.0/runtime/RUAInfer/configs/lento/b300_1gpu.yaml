@@ -1,0 +1,143 @@
+# Lento preset for single-GPU NVIDIA B300 (SM103a) with CUDA MPS co-location
+# and opt-in Blackwell megakernel + Molmo point_ngram plugins.
+name: lento
+
+gateway:
+  host: 127.0.0.1
+  port: 8080
+
+endpoints:
+  qwen27b:
+    api: openai
+    backend: vllm
+    model: /path/to/models/Qwen3.8-27B-PEAR-NVFP4  # Or mit-han-lab/Qwen3.8-27B-PEAR
+    host: 127.0.0.1
+    port: 33710
+    gpus: [0]
+    tp: 1
+    gpu_memory_utilization: 0.45
+    mps:
+      enabled: true
+      active_thread_percentage: 100
+      pipe_directory: /tmp/nvidia-mps
+      log_directory: /tmp/nvidia-mps-log
+    max_model_len: 262144
+    max_num_seqs: 1
+    max_num_batched_tokens: 32768
+    dtype: bfloat16
+    enable_prefix_caching: true
+    enable_cuda_graph: true
+    speculative:
+      enabled: true
+      method: dflash2
+      draft_model: z-lab/Qwen3.8-27B-DFlash2
+      num_tokens: 7
+      draft_sample_method: probabilistic
+    quantization:
+      method: modelopt_mixed
+      kv_cache_dtype: bfloat16
+      four_six_nvfp4: true
+    plugins:
+      - blackwell_megakernel
+    capabilities:
+      - chat_completions
+      - tool_calling
+      - vision
+      - kv_eviction
+    args:
+      cudagraph_mode: FULL_AND_PIECEWISE
+      cudagraph_mm_encoder: true
+      mamba_cache_mode: align
+      allowed_local_media_path: /dev/shm/ruainfer/media
+      tool_call_parser: qwen3_coder
+      reasoning_parser: qwen3
+    env:
+      OMP_NUM_THREADS: "1"
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+
+  molmo:
+    api: grounder
+    backend: role_worker
+    adapter: molmo
+    runtime: vllm
+    model: allenai/Molmo2-8B
+    host: 127.0.0.1
+    port: 28320
+    gpus: [0]
+    tp: 1
+    gpu_memory_utilization: 0.16
+    mps:
+      enabled: true
+      active_thread_percentage: 100
+      pipe_directory: /tmp/nvidia-mps
+      log_directory: /tmp/nvidia-mps-log
+    max_model_len: 4096
+    max_num_seqs: 8
+    dtype: bfloat16
+    enable_cuda_graph: true
+    quantization:
+      method: nvfp4
+    speculative:
+      enabled: true
+      method: point_ngram
+      num_tokens: 7
+      prompt_lookup_min: 2
+      prompt_lookup_max: 3
+    plugins:
+      - molmo_point_ngram
+    capabilities:
+      - ground
+      - ground_surface
+      - verify
+      - point_xy
+    options:
+      max_crops: 6
+      compile_mm_encoder: true
+      compile_mm_mode: default
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: "1"
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+
+  fastseg:
+    api: segmenter
+    backend: role_worker
+    adapter: fast_perception
+    runtime: torch
+    model: FastSAM-x+SigLIP2
+    host: 127.0.0.1
+    port: 29324
+    gpus: [0]
+    tp: 1
+    gpu_memory_utilization: 0.06
+    mps:
+      enabled: true
+      active_thread_percentage: 100
+      pipe_directory: /tmp/nvidia-mps
+      log_directory: /tmp/nvidia-mps-log
+    max_model_len: 64
+    max_num_seqs: 64
+    dtype: bfloat16
+    enable_prefix_caching: false
+    enable_cuda_graph: true
+    capabilities:
+      - perceive
+      - segment
+      - category_batch
+      - mask_rle
+    options:
+      detector_checkpoint: /path/to/models/FastSAM-x.pt
+      matcher_checkpoint: google/siglip2-base-patch16-224
+      detector_dtype: fp16
+      prompt_mode: sam3_replace
+      fastsam_cudagraph: true
+      siglip_cudagraph: true
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: "1"
+
+roles:
+  planner: qwen27b
+  observer: qwen27b
+  grounder: molmo
+  segmenter: fastseg

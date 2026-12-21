@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Please cite this software and report the source version, GPU, and checkpoint when publishing experimental results."
+type: software
+title: "UltraFast Embodied — GR00T N1.7 and Lento 1.0 inference on LIBERO"
+authors:
+  - name: "UltraFast Embodied contributors"
+repository-code: "https://github.com/ultrafast-embodied/ultrafast-embodied"
+url: "https://ultrafast-embodied.github.io/"
+license: Apache-2.0
+keywords:
+  - embodied-ai
+  - vla
+  - rua
+  - groot
+  - lento
+  - libero
+  - cuda
+  - inference
+references:
+  - type: article
+    title: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots"
+    authors:
+      - name: "NVIDIA"
+    year: 2025
+    doi: "10.48550/arXiv.2503.14734"
+  - type: article
+    title: "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning"
+    authors:
+      - family-names: Liu
+        given-names: Bo
+      - family-names: Zhu
+        given-names: Yifeng
+      - family-names: Gao
+        given-names: Chongkai
+      - family-names: Feng
+        given-names: Yihao
+      - family-names: Liu
+        given-names: Qiang
+      - family-names: Zhu
+        given-names: Yuke
+      - family-names: Stone
+        given-names: Peter
+    year: 2023
+    doi: "10.48550/arXiv.2306.03310"

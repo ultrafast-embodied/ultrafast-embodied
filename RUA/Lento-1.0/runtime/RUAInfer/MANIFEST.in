@@ -1,0 +1,5 @@
+include README.md LICENSE NOTICE CITATION.cff
+include pyproject.toml setup.py ruainfer-install.sh
+recursive-include ruainfer *.py *.cu *.cuh *.cpp *.h *.md *.yaml *.yml *.json
+recursive-include configs *.yaml *.yml *.json *.md
+recursive-include scripts *.py *.sh *.txt *.md

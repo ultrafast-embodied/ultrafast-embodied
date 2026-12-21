@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Please cite this software and report the tested commit, GPU and checkpoint."
+type: software
+title: "UltraFast Embodied — GR00T N1.7 inference on RTX 4090 and RTX 5090"
+authors:
+  - name: "UltraFast Embodied contributors"
+repository-code: "https://github.com/ultrafast-embodied/ultrafast-embodied"
+url: "https://ultrafast-embodied.github.io/"
+license: Apache-2.0
+keywords:
+  - GR00T
+  - LIBERO
+  - CUDA
+  - inference
+references:
+  - type: article
+    title: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots"
+    authors:
+      - name: "NVIDIA"
+    year: 2025
+    doi: "10.48550/arXiv.2503.14734"
+  - type: article
+    title: "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning"
+    authors:
+      - family-names: Liu
+        given-names: Bo
+      - family-names: Zhu
+        given-names: Yifeng
+      - family-names: Gao
+        given-names: Chongkai
+      - family-names: Feng
+        given-names: Yihao
+      - family-names: Liu
+        given-names: Qiang
+      - family-names: Zhu
+        given-names: Yuke
+      - family-names: Stone
+        given-names: Peter
+    year: 2023
+    doi: "10.48550/arXiv.2306.03310"

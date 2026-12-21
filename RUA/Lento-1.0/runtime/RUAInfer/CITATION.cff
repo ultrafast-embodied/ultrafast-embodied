@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "RUAInfer: Inference Infrastructure for Robot-Use-Agent (RUA)"
+message: "If you use RUAInfer in your research or robotics deployments, please cite this repository."
+type: software
+authors:
+  - name: "The RUAInfer Authors"
+repository-code: "https://github.com/RLinf/RUAInfer"
+url: "https://github.com/RLinf/RUAInfer"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-06"
+keywords:
+  - embodied-ai
+  - robot-use-agents
+  - inference-serving
+  - speculative-decoding
+  - cuda-mps
+references:
+  - type: software
+    title: "RPent: Multi-Agent Robot Use Agent Framework"
+    url: "https://github.com/RLinf/RPent"
+  - type: software
+    title: "PEAR"
+    notes: "Referenced for SM103a persistent megakernel and cooperative speculative execution design."
+  - type: software
+    title: "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention"
+    url: "https://github.com/vllm-project/vllm"

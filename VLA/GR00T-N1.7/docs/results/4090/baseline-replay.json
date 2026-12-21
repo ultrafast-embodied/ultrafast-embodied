@@ -1,0 +1,33 @@
+{
+  "source": "Full replay of the native comparison before integration, with regenerated calibration inputs. The quick-start integration was checked separately on a subset.",
+  "historical_results": "baselines.json",
+  "gpu": "RTX 4090",
+  "clock_mhz": 2520,
+  "model": "GR00T-N1.7-LIBERO/libero_10",
+  "observations": 20,
+  "warmups_per_observation": 10,
+  "samples_per_scope": 2000,
+  "episodes_per_runtime": 500,
+  "max_steps_per_episode": 720,
+  "replan_interval_steps": 8,
+  "calibration": {
+    "manifest": "../../../RTX-4090/config/calibration/baselines/manifest.json",
+    "reconstructed_frames": 80,
+    "matching_original_frames": 78,
+    "flashrt_frames_used": 40,
+    "flashrt_replacement_used": "t02_s903019_q12.npz"
+  },
+  "results": {
+    "TensorRT": {"e2e_p50_ms": 22.8137255, "model_p50_ms": 21.038052, "successes": 447},
+    "FlashRT": {"e2e_p50_ms": 18.3275215, "model_p50_ms": 16.4364095, "successes": 445},
+    "APXINF": {"e2e_p50_ms": 23.0401525, "model_p50_ms": 20.6276215, "successes": 455}
+  },
+  "decoded_action_relative_l2_above_0.05": {
+    "TensorRT": {},
+    "FlashRT": {"t02_i07_q08": 0.056347, "t07_i07_q00": 0.112622, "t09_i07_q08": 0.074850},
+    "APXINF": {"t00_i07_q08": 0.383010, "t07_i07_q00": 0.086237, "t09_i07_q08": 0.185091}
+  },
+  "changed_outcomes": [
+    {"runtime": "FlashRT", "task": 2, "initial": 17, "original_success": true, "replay_success": false}
+  ]
+}

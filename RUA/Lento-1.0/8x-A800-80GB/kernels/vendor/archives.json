@@ -1,0 +1,10 @@
+{
+  "cutlass-e94e888df3551224738bfa505787b515eae8352f.tar.gz": {
+    "url": "https://github.com/NVIDIA/cutlass/archive/e94e888df3551224738bfa505787b515eae8352f.tar.gz",
+    "sha256": "a1bc442261ce85e07ce0b4f69c49c8dfe9e9e0c58baa034b7118a3895218caa5"
+  },
+  "flash-attention-f3e1a4f74c99145c0717709860bf765de1703779.tar.gz": {
+    "url": "https://github.com/Dao-AILab/flash-attention/archive/f3e1a4f74c99145c0717709860bf765de1703779.tar.gz",
+    "sha256": "088552752435faf7902d6c64aa41cb297f3d2354d81aa992d6be8bb074eed7cf"
+  }
+}

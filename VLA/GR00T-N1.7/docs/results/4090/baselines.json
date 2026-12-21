@@ -1,0 +1,68 @@
+{
+  "official_run": "official.json",
+  "source": "PyTorch CUDA Graph latency from the paired 4090 run in summary.json. Other timings and all baseline success counts from the LIBERO-10 framework comparison.",
+  "gpu": "RTX 4090",
+  "model": "GR00T-N1.7-LIBERO",
+  "checkpoint_revision": "658540327860f93dd2cb9c1ed3e3b10fb792a0eb",
+  "clock_mhz": 2520,
+  "clock_locked": true,
+  "cuda_graph": true,
+  "batch_size": 1,
+  "cameras": 2,
+  "rgb_resolution": [
+    256,
+    256
+  ],
+  "denoising_steps": 4,
+  "latency": {
+    "statistic": "pooled P50, milliseconds",
+    "tasks": 10,
+    "observations_per_task": 2,
+    "warmups_per_observation": 10,
+    "timed_calls_per_observation": 100,
+    "samples_per_metric": 2000,
+    "e2e": "CPU images, state, prompt and noise to decoded actions on the CPU",
+    "model": "PyTorch CUDA Graph uses staged graph replay with synchronization. Vendor timings use the original framework comparison's model scope."
+  },
+  "closed_loop": {
+    "tasks": 10,
+    "initial_states_per_task": 50,
+    "paired_initial_states_and_noise": true,
+    "replan_interval_steps": 8,
+    "max_steps_per_episode": 720
+  },
+  "results": {
+    "PyTorch CUDA Graph": {
+      "precision": "BF16",
+      "e2e_p50_ms": 30.8903675,
+      "model_p50_ms": 29.0359125,
+      "successes": 447,
+      "episodes": 500,
+      "success_percent": 89.4
+    },
+    "TensorRT": {
+      "precision": "FP32 / BF16",
+      "e2e_p50_ms": 22.811368,
+      "model_p50_ms": 21.039001,
+      "successes": 447,
+      "episodes": 500,
+      "success_percent": 89.4
+    },
+    "FlashRT": {
+      "precision": "Mixed FP8",
+      "e2e_p50_ms": 18.298571,
+      "model_p50_ms": 16.423603,
+      "successes": 446,
+      "episodes": 500,
+      "success_percent": 89.2
+    },
+    "APXINF": {
+      "precision": "W8A8 / BF16",
+      "e2e_p50_ms": 23.013862,
+      "model_p50_ms": 20.640465,
+      "successes": 455,
+      "episodes": 500,
+      "success_percent": 91.0
+    }
+  }
+}

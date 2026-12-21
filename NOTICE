@@ -1,0 +1,129 @@
+Ultrafast-Embodied
+
+Original code in VLA and RUA is licensed under the Apache License 2.0
+(see LICENSE). Third-party software, model weights, datasets and simulation
+assets remain subject to their respective licenses and notices.
+
+VLA / GR00T N1.7 for RTX 4090 and RTX 5090
+-----------------------------------------
+License paths in this section are relative to VLA/GR00T-N1.7/ in the
+repository and to the package root in standalone RTX 4090 builds.
+
+The RTX 5090 implementation retains the parent project's Apache License 2.0
+and the following NaiveRT attribution.
+
+NaiveRT
+Copyright 2026 NaiveAI
+This product includes software developed at NaiveAI.
+
+External components
+
+Isaac-GR00T
+https://github.com/NVIDIA/Isaac-GR00T
+Revision c56f54128d92f743889b7e4cecfc1ceafd88739e
+The reference license is reproduced in licenses/Isaac-GR00T.txt.
+
+PyTorch
+https://github.com/pytorch/pytorch
+The bundled upstream notices are reproduced in licenses/PyTorch.txt.
+
+Ultrafast-Bench
+Copyright 2026 Ultrafast-Bench contributors
+The RTX 4090 evaluation tools include code from Ultrafast-Bench.
+The license and attribution are reproduced in licenses/Ultrafast-Bench.txt.
+
+LIBERO
+https://github.com/Lifelong-Robot-Learning/LIBERO
+Copyright (c) 2023 Lifelong Robot Learning
+The RTX 4090 benchmark includes 20 fixed observations and 80 separate
+procedural calibration observations from LIBERO-10.
+The upstream MIT license is reproduced in licenses/LIBERO.txt.
+
+FlashAttention
+https://github.com/Dao-AILab/flash-attention
+The RTX 4090 setup installs the upstream package and its CUDA extension
+from the official release. Its license accompanies the installed package.
+
+Optional RTX 4090 baselines
+The launcher fetches upstream sources and dependencies at setup time.
+Isaac-GR00T deployment revision 9fbe86ad985f909d412165033267e9cff239b64c
+TensorRT https://github.com/NVIDIA/TensorRT
+FlashRT https://github.com/flashrt-project/FlashRT
+CUTLASS https://github.com/NVIDIA/cutlass
+ApxInf https://github.com/infinigence/ApxInf
+See each upstream distribution for its license and notices.
+
+RTX 5090 FlashRT baseline adapter (Apache-2.0)
+https://github.com/flashrt-project/FlashRT
+Revision f0653da8ed18505d2bd2177c78f9eac6cb6626ee
+RTX-5090/baselines/flashrt/backbone.py and frontend.py adapt code from FlashRT.
+See RTX-5090/baselines/flashrt/FLASHRT_LICENSE and THIRD_PARTY.md for the license
+and summary of modifications.
+
+Model resources
+https://huggingface.co/nvidia/GR00T-N1.7-3B
+https://huggingface.co/nvidia/GR00T-N1.7-LIBERO
+https://huggingface.co/nvidia/Cosmos-Reason2-2B
+
+For the RTX 5090 release, the LIBERO processor configuration, embodiment mapping and normalization
+statistics have been reduced to the libero_sim entry. The runtime includes
+calibration scales for the base checkpoint. Model weights are downloaded
+separately and remain subject to their respective model terms.
+
+The RTX 4090 release uses GR00T-N1.7-LIBERO. The RTX 5090 Quick Start and
+closed-loop evaluation use GR00T-N1.7-LIBERO, while the base-weight latency
+comparison uses GR00T-N1.7-3B. See licenses/NVIDIA-Open-Model.txt for the
+NVIDIA Open Model License Agreement provided with the model integration.
+
+Licensed by NVIDIA Corporation under the NVIDIA Open Model License
+Built on NVIDIA Cosmos
+
+Changes in this distribution
+
+The GPU implementations use separate build and benchmark paths. The RTX 4090
+package includes calibration tables, test frames and license files. Both
+implementations include a setup launcher and numerical and latency benchmarks.
+
+RUA / Lento 1.0 (full repository only)
+-------------------------------------
+Paths in this section are relative to RUA/Lento-1.0/.
+
+RPent (Apache-2.0)
+See runtime/RPent/LICENSE. This distribution keeps the core runtime and LIBERO
+integration and omits unrelated robot and simulator backends.
+
+RUAInfer (Apache-2.0)
+Copyright 2026 The RUAInfer Authors.
+See runtime/RUAInfer/LICENSE and runtime/RUAInfer/NOTICE for the full
+upstream attribution, including PEAR and DFlash. The perception kernels under
+8x-A800-80GB/kernels/other/naivert/ are authored under Apache-2.0 by The
+RUAInfer Authors (independent of NaiveAI's NaiveRT in the VLA directory).
+
+RLinf (Apache-2.0)
+See benchmarks/vendor/RLinf/LICENSE. This distribution keeps the LIBERO
+environment and limits the registry to LIBERO. Logging uses the Python
+standard library in place of the distributed training scheduler.
+
+LIBERO
+Copyright (c) 2023 Lifelong Robot Learning
+See benchmarks/vendor/LIBERO/LICENSE for the MIT license on the code and
+benchmarks/vendor/LIBERO/README.md for the dataset terms (CC BY 4.0).
+
+vLLM (Apache-2.0) and Flash Linear Attention (MIT)
+Copyright contributors to the vLLM project
+Copyright (c) 2023-2025, Songlin Yang, Yu Zhang
+The GDN kernels adapt Flash Linear Attention code via vLLM. See
+licenses/Flash-Linear-Attention.txt and the original attribution headers in
+8x-A800-80GB/kernels/prefill/gdn.py and
+runtime/RUAInfer/ruainfer/models/ultrafast/.
+
+FlashAttention (BSD-3-Clause) and CUTLASS (BSD-3-Clause)
+https://github.com/Dao-AILab/flash-attention
+https://github.com/NVIDIA/cutlass
+Pinned source revisions and SHA-256 checksums are recorded in
+8x-A800-80GB/kernels/vendor/archives.json and fetched automatically at build
+time. Each upstream archive includes its respective license file (LICENSE for
+FlashAttention and LICENSE.txt for CUTLASS).
+
+Model weights, simulation assets and NVIDIA libraries retain the terms
+provided by their publishers.

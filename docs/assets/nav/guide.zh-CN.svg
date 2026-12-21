@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="34" viewBox="0 0 132 34" role="img" aria-labelledby="label">
+  <title id="label">Agent 指南</title>
+  <style>
+    svg{color:#334155}
+    .tab{fill:#f6f8fb;stroke:#dce3ee}
+    @media(prefers-color-scheme:dark){
+      svg{color:#dbe4f2}
+      .tab{fill:#161e2a;stroke:#344155}
+    }
+  </style>
+  <rect class="tab" x=".5" y=".5" width="131" height="33" rx="8"/>
+  <g transform="translate(17 8) scale(.75)" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 4.5q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1zM12 5.5v15"/></g>
+  <text x="78.5" y="22" text-anchor="middle" fill="currentColor" font-family="Inter,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="15" font-weight="600">Agent 指南</text>
+</svg>

@@ -1,0 +1,13 @@
+# Keep scripts and source files portable across Linux and Windows.
+* text=auto eol=lf
+
+# Calibration data, simulation states, archives and media.
+*.npz binary
+*.init binary
+*.pruned_init binary
+*.tar.gz binary
+*.gif binary
+*.jpg binary
+*.mp4 binary
+*.pdf binary
+*.png binary

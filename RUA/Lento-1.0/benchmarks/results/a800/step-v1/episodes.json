@@ -1,0 +1,272 @@
+[
+  {
+    "run": 1,
+    "backend": "vllm",
+    "task": {
+      "suite": "libero_10",
+      "task": 0,
+      "seed": 0
+    },
+    "stack": "lento",
+    "termination_reason": "native_task_success",
+    "success": true,
+    "environment_success": true,
+    "valid": true,
+    "eligible_for_aggregation": true,
+    "elapsed_s": 107.9205,
+    "planner_error": false,
+    "stop_info": {
+      "reason": "native_task_success",
+      "category": "finish",
+      "execution_certain": true,
+      "result_delivery_complete": true,
+      "cleanup_complete": true,
+      "allow_new_session": false,
+      "process_interrupted": false
+    },
+    "observer": {
+      "protocol": "step-v1",
+      "scheduled": 255,
+      "verified": 255,
+      "unconfirmed": 0,
+      "errors": 0,
+      "stale": 0,
+      "anomalies": 2,
+      "mid_act_cell_interrupts": 0,
+      "mid_act_anomalies": 0
+    },
+    "first5": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "exit_status": 0
+  },
+  {
+    "run": 1,
+    "backend": "rua",
+    "task": {
+      "suite": "libero_10",
+      "task": 0,
+      "seed": 0
+    },
+    "stack": "lento-integrated",
+    "termination_reason": "native_task_success",
+    "success": true,
+    "environment_success": true,
+    "valid": true,
+    "eligible_for_aggregation": true,
+    "elapsed_s": 61.0176,
+    "planner_error": false,
+    "stop_info": {
+      "reason": "native_task_success",
+      "category": "finish",
+      "execution_certain": true,
+      "result_delivery_complete": true,
+      "cleanup_complete": true,
+      "allow_new_session": false,
+      "process_interrupted": false
+    },
+    "observer": {
+      "protocol": "step-v1",
+      "scheduled": 256,
+      "verified": 256,
+      "unconfirmed": 0,
+      "errors": 0,
+      "stale": 0,
+      "anomalies": 2,
+      "mid_act_cell_interrupts": 0,
+      "mid_act_anomalies": 0
+    },
+    "first5": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "exit_status": 0
+  },
+  {
+    "run": 2,
+    "backend": "vllm",
+    "task": {
+      "suite": "libero_10",
+      "task": 0,
+      "seed": 0
+    },
+    "stack": "lento",
+    "termination_reason": "native_task_success",
+    "success": true,
+    "environment_success": true,
+    "valid": true,
+    "eligible_for_aggregation": true,
+    "elapsed_s": 107.6503,
+    "planner_error": false,
+    "stop_info": {
+      "reason": "native_task_success",
+      "category": "finish",
+      "execution_certain": true,
+      "result_delivery_complete": true,
+      "cleanup_complete": true,
+      "allow_new_session": false,
+      "process_interrupted": false
+    },
+    "observer": {
+      "protocol": "step-v1",
+      "scheduled": 255,
+      "verified": 255,
+      "unconfirmed": 0,
+      "errors": 0,
+      "stale": 0,
+      "anomalies": 2,
+      "mid_act_cell_interrupts": 0,
+      "mid_act_anomalies": 0
+    },
+    "first5": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "exit_status": 0
+  },
+  {
+    "run": 2,
+    "backend": "rua",
+    "task": {
+      "suite": "libero_10",
+      "task": 0,
+      "seed": 0
+    },
+    "stack": "lento-integrated",
+    "termination_reason": "native_task_success",
+    "success": true,
+    "environment_success": true,
+    "valid": true,
+    "eligible_for_aggregation": true,
+    "elapsed_s": 59.9522,
+    "planner_error": false,
+    "stop_info": {
+      "reason": "native_task_success",
+      "category": "finish",
+      "execution_certain": true,
+      "result_delivery_complete": true,
+      "cleanup_complete": true,
+      "allow_new_session": false,
+      "process_interrupted": false
+    },
+    "observer": {
+      "protocol": "step-v1",
+      "scheduled": 256,
+      "verified": 256,
+      "unconfirmed": 0,
+      "errors": 0,
+      "stale": 0,
+      "anomalies": 1,
+      "mid_act_cell_interrupts": 0,
+      "mid_act_anomalies": 0
+    },
+    "first5": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "exit_status": 0
+  },
+  {
+    "run": 3,
+    "backend": "vllm",
+    "task": {
+      "suite": "libero_10",
+      "task": 0,
+      "seed": 0
+    },
+    "stack": "lento",
+    "termination_reason": "native_task_success",
+    "success": true,
+    "environment_success": true,
+    "valid": true,
+    "eligible_for_aggregation": true,
+    "elapsed_s": 106.5145,
+    "planner_error": false,
+    "stop_info": {
+      "reason": "native_task_success",
+      "category": "finish",
+      "execution_certain": true,
+      "result_delivery_complete": true,
+      "cleanup_complete": true,
+      "allow_new_session": false,
+      "process_interrupted": false
+    },
+    "observer": {
+      "protocol": "step-v1",
+      "scheduled": 255,
+      "verified": 255,
+      "unconfirmed": 0,
+      "errors": 0,
+      "stale": 0,
+      "anomalies": 2,
+      "mid_act_cell_interrupts": 0,
+      "mid_act_anomalies": 0
+    },
+    "first5": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "exit_status": 0
+  },
+  {
+    "run": 3,
+    "backend": "rua",
+    "task": {
+      "suite": "libero_10",
+      "task": 0,
+      "seed": 0
+    },
+    "stack": "lento-integrated",
+    "termination_reason": "native_task_success",
+    "success": true,
+    "environment_success": true,
+    "valid": true,
+    "eligible_for_aggregation": true,
+    "elapsed_s": 59.9545,
+    "planner_error": false,
+    "stop_info": {
+      "reason": "native_task_success",
+      "category": "finish",
+      "execution_certain": true,
+      "result_delivery_complete": true,
+      "cleanup_complete": true,
+      "allow_new_session": false,
+      "process_interrupted": false
+    },
+    "observer": {
+      "protocol": "step-v1",
+      "scheduled": 256,
+      "verified": 256,
+      "unconfirmed": 0,
+      "errors": 0,
+      "stale": 0,
+      "anomalies": 2,
+      "mid_act_cell_interrupts": 0,
+      "mid_act_anomalies": 0
+    },
+    "first5": [
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "exit_status": 0
+  }
+]

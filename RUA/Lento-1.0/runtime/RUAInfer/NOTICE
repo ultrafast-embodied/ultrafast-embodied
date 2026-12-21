@@ -1,0 +1,18 @@
+RUAInfer
+Copyright 2026 The RUAInfer Authors.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream Attribution & RUAInfer Contributions
+---------------------------------------------
+RUAInfer clearly separates upstream open-source research components it integrates from RUAInfer's own runtime and systems engineering:
+
+- PEAR (https://github.com/mit-han-lab/pear, Apache-2.0, arXiv:2611.18562): Upstream Blackwell SM103a/SM120 persistent decode & draft-verify megakernels and worker hooks (`ruainfer/engines/kernels/sm103_blackwell/`, `blackwell/`, `rtx_blackwell/`, `deploy_kernels.py`, `worker_extension.py`) are integrated from MIT HAN Lab's PEAR project. RUAInfer packages and integrates these kernels into its multi-role vLLM serving stack and single-GPU CUDA MPS co-location orchestrator.
+- DFlash / DFlash2: Upstream block-diffusion speculative drafting algorithm and draft weights (`z-lab/Qwen3.8-27B-DFlash2` / `Qwen3.8-27B-PEAR-DFlash2`).
+- Four-Six: Upstream adaptive NVFP4 (`M=4` vs `M=6` per-block MSE selection) and static FP8 mixed-precision quantization algorithm, wrapped by RUAInfer's export/CLI tooling (`scripts/quantize/`, `foursix_quant.py`).
+- vLLM, SGLang, and FlashInfer: Upstream LLM serving engines, PagedAttention/Pooling runners, and attention/GEMM/sampling primitives.
+- RPent (https://github.com/RLinf/RPent): Upper-layer multi-agent Robot Use Agent (RUA) framework & asynchronous environment observer runtime, completely decoupled from RUAInfer via role-based protocols.
+- Strata9: On-device / edge inference runtime integration target.
+- Upstream foundation & perception models: Qwen3.8, Molmo 2, FastSAM, SigLIP 2, and SAM 3.
+
+RUAInfer's own systems contributions include: the decoupled 6-role (`ModelRole`) serving abstraction & dual-codec `msgpack` + `/dev/shm` Role RPC, ingress media offload & cross-role `frame_ref` ring buffer, `supersede_group` stale-drop & active stream abort, episode KV eviction, single-GPU 3-service CUDA MPS co-location (`ruainfer/orchestrator/mps.py`), perception acceleration (`Molmo2` `point_ngram` & vLLM-pooled `FastSAM-x + SigLIP2` CUDA Graphs), and 8x H100 (`sm90_hopper`) custom CUDA kernels & 8x A800 concurrency presets.

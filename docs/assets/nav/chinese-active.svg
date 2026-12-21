@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="34" viewBox="0 0 94 34" role="img" aria-labelledby="label">
+  <title id="label">简体中文</title>
+  <style>
+    svg{color:#234bd2}
+    .tab{fill:#e4edff;stroke:#dce3ee}.divider{stroke:#d2dcea}
+    @media(prefers-color-scheme:dark){
+      svg{color:#99b5ff}
+      .tab{fill:#233867;stroke:#344155}.divider{stroke:#3d4e65}
+    }
+  </style>
+  <path class="tab" d="M0 .5H85A8.5 8.5 0 0 1 93.5 9v16a8.5 8.5 0 0 1-8.5 8.5H0"/><path class="divider" d="M.5 7v20"/>
+  <circle cx="14.5" cy="17" r="6.5" fill="#365be5"/><path d="m11.2 17 2.2 2.3 4.3-4.6" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="57" y="22" text-anchor="middle" fill="currentColor" font-family="Inter,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="14.5" font-weight="700">简体中文</text>
+</svg>

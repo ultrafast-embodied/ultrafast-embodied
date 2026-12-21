@@ -1,0 +1,8 @@
+{
+  "tf_kl_mean":0.025, "tf_kl_p99":0.25, "tf_kl_p99_pooled":0.25,
+  "tf_top1_all":0.90, "tf_top1_confident":0.97, "tf_accept_min":0.97,
+  "min_positions":448, "fr_near_tie_tol":0,
+  "relative_history":0.05, "relative_action":0.05,
+  "max_action":0.10, "action_rmse":0.025,
+  "prefill_backbone":0.01, "prefill_vl":0.04, "prefill_st":0.01
+}

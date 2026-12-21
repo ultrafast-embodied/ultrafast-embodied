@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="34" viewBox="0 0 88 34" role="img" aria-labelledby="label">
+  <title id="label">English</title>
+  <style>
+    svg{color:#234bd2}
+    .tab{fill:#e4edff;stroke:#dce3ee}
+    @media(prefers-color-scheme:dark){
+      svg{color:#99b5ff}
+      .tab{fill:#233867;stroke:#344155}
+    }
+  </style>
+  <path class="tab" d="M88 .5H9A8.5 8.5 0 0 0 .5 9v16A8.5 8.5 0 0 0 9 33.5H88"/>
+  <circle cx="14.5" cy="17" r="6.5" fill="#365be5"/><path d="m11.2 17 2.2 2.3 4.3-4.6" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="22" text-anchor="middle" fill="currentColor" font-family="Inter,Segoe UI,Arial,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-size="15" font-weight="700">English</text>
+</svg>

@@ -1,0 +1,7 @@
+PyOpenGL==4.0.0
+absl-py==2.5.1
+etils==1.15.0
+glfw==2.11.1
+importlib_resources==7.1.0
+mujoco==3.3.0
+zipp==4.1.2

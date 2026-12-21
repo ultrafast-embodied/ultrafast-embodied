@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 322" width="1000" height="322" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">VLA · GR00T N1.7 · End-to-end latency</title>
+  <desc id="description">On RTX 4090, FlashRT takes 18.299 ms and UltraFast takes 10.200 ms (1.79×). On RTX 5090, FlashRT NVFP4 takes 11.6412 ms and UltraFast takes 4.7207 ms (2.47×). The estimated non-model time is the difference between end-to-end and model latency. Default runtime checkpoint: GR00T-N1.7-LIBERO (libero_10 fine-tune).</desc>
+  <defs>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums;fill:#192536}
+      .paper{fill:#fff}.outline{stroke:#d4deea}.line{stroke:#dce4ed}.tint{fill:#f3f7ff}
+      .title{font-size:22px;font-weight:700}.legend{font-size:16px;fill:#445164}
+      .hardware,.engine,.total{font-size:18px;font-weight:600}.detail{font-size:16px;fill:#556375}
+      .engine,.total{font-size:17px}.em,.top{fill:#1557e6}
+      .factor{font:italic 44px Georgia,"Times New Roman",serif;letter-spacing:-1.5px}
+      .column{font-size:17px;font-weight:600}
+      .num{font-size:14px;font-weight:600;fill:#112237}.white{fill:#fff}
+      .m-ink{stroke:#152538}.m-blue,.m-joint{stroke:#1557e6}.m-joint{fill:white}.m-spark{fill:#f5b301}
+      @media(prefers-color-scheme:dark){
+        .paper{fill:#10151d}.outline{stroke:#394352}.line{stroke:#334050}.tint{fill:#162239}
+        text{fill:#e8edf5}.legend,.detail{fill:#bbc7d6}.em,.top{fill:#85adff}
+        .m-ink{stroke:#e8edf5}.m-blue,.m-joint{stroke:#85adff}.m-joint{fill:#10151d}
+      }
+    </style>
+    <clipPath id="panel"><rect x="0.5" y="0.5" width="999" height="321" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1000" height="322" class="paper"/>
+    <rect width="1000" height="4" class="top"/>
+    <rect x="849" y="4" width="151" height="286" class="tint"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="321" rx="17" class="outline" fill="none"/>
+  <path class="line" d="M0 68H1000 M849 5V289 M0 179H1000"/>
+  <g transform="translate(21 20) scale(1.03)">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path class="m-ink" d="M5 27.2h12.5" stroke-width="3"/>
+      <path class="m-ink" d="M11.2 26.6L13.4 15.8" stroke-width="3.5"/>
+      <path class="m-blue" d="M13.4 15.8L22 11.1" stroke-width="3.5"/>
+      <path class="m-blue" d="M23.8 8.6l3.1-1.5M24.5 13.8l3.3.7" stroke-width="2.4"/>
+    </g>
+    <circle class="m-joint" cx="13.4" cy="15.8" r="2.5" stroke-width="1.8"/>
+    <path class="m-spark" d="M26.6 0.6c.45 2.5 1.25 3.3 3.75 3.75-2.5.45-3.3 1.25-3.75 3.75-.45-2.5-1.25-3.3-3.75-3.75 2.5-.45 3.3-1.25 3.75-3.75z"/>
+  </g>
+  <text x="64" y="43" class="title">End-to-end latency</text>
+  <text x="923" y="42" class="column em" text-anchor="middle">Speedup</text>
+  <rect x="451" y="30" width="13" height="13" rx="3" fill="#2458d3"/>
+  <text x="471" y="42" class="legend">GPU model time</text>
+  <rect x="639" y="30" width="13" height="13" rx="3" fill="#97b9ff"/>
+  <text x="659" y="42" class="legend">Outside model (est.)</text>
+  <g>
+    <text x="26" y="117.5" class="hardware">RTX 4090</text>
+    <text x="26" y="141.5" class="detail">20 frames</text>
+    <text x="923" y="138.5" text-anchor="middle" class="factor em">1.79×</text>
+    <text x="155" y="109.5" class="engine">FlashRT</text>
+    <clipPath id="bar00"><rect x="311" y="89.5" width="409" height="28" rx="5"/></clipPath>
+    <g clip-path="url(#bar00)">
+      <rect x="311" y="89.5" width="367.092" height="28" fill="#2458d3"/>
+      <rect x="678.092" y="89.5" width="41.908" height="28" fill="#97b9ff"/>
+    </g>
+    <text x="494.546" y="108.5" text-anchor="middle" class="num white">16.42</text>
+    <text x="699.046" y="108.5" text-anchor="middle" class="num">1.87</text>
+    <text x="732" y="109.5" class="total">18.299 ms</text>
+    <text x="155" y="149.5" class="engine em">UltraFast</text>
+    <clipPath id="bar01"><rect x="311" y="129.5" width="227.992" height="28" rx="5"/></clipPath>
+    <g clip-path="url(#bar01)">
+      <rect x="311" y="129.5" width="226.186" height="28" fill="#2458d3"/>
+      <rect x="537.186" y="129.5" width="1.806" height="28" fill="#97b9ff"/>
+    </g>
+    <text x="424.093" y="148.5" text-anchor="middle" class="num white">10.12</text>
+    <text x="550.992" y="149.5" class="total em">10.200 ms</text>
+  </g>
+  <g>
+    <text x="26" y="228.5" class="hardware">RTX 5090</text>
+    <text x="26" y="252.5" class="detail">149 / 155 tokens</text>
+    <text x="923" y="249.5" text-anchor="middle" class="factor em">2.47×</text>
+    <text x="155" y="220.5" class="engine">FlashRT NVFP4</text>
+    <clipPath id="bar10"><rect x="311" y="200.5" width="260.198" height="28" rx="5"/></clipPath>
+    <g clip-path="url(#bar10)">
+      <rect x="311" y="200.5" width="176.505" height="28" fill="#2458d3"/>
+      <rect x="487.505" y="200.5" width="83.693" height="28" fill="#97b9ff"/>
+    </g>
+    <text x="399.253" y="219.5" text-anchor="middle" class="num white">7.90</text>
+    <text x="529.352" y="219.5" text-anchor="middle" class="num">3.74</text>
+    <text x="583.198" y="220.5" class="total">11.6412 ms</text>
+    <text x="155" y="260.5" class="engine em">UltraFast</text>
+    <clipPath id="bar11"><rect x="311" y="240.5" width="105.515" height="28" rx="5"/></clipPath>
+    <g clip-path="url(#bar11)">
+      <rect x="311" y="240.5" width="103.445" height="28" fill="#2458d3"/>
+      <rect x="414.445" y="240.5" width="2.07" height="28" fill="#97b9ff"/>
+    </g>
+    <text x="362.722" y="259.5" text-anchor="middle" class="num white">4.63</text>
+    <text x="428.515" y="260.5" class="total em">4.7207 ms</text>
+  </g>
+  <path class="line" d="M0 289H1000"/>
+  <text x="26" y="311" class="detail">Default runtime checkpoint: GR00T-N1.7-LIBERO (libero_10 fine-tune)</text>
+</svg>

@@ -1,0 +1,5 @@
+bddl==3.6.0
+easydict==1.15
+future==1.0.0
+gym-notices==0.1.0
+gym==0.26.2

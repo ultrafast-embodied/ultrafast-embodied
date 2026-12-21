@@ -1,0 +1,150 @@
+# Lento preset for 8x NVIDIA A800 (SM80) BF16 serving.
+name: lento
+
+gateway:
+  host: 127.0.0.1
+  port: 8080
+
+endpoints:
+  qwen27b:
+    api: openai
+    backend: vllm
+    model: Qwen/Qwen3.8-27B
+    host: 127.0.0.1
+    port: 26793
+    gpus: [0, 1, 2, 3, 4, 5, 6, 7]
+    tp: 8
+    gpu_memory_utilization: 0.50
+    max_model_len: 65536
+    max_num_seqs: 2
+    max_num_batched_tokens: 32768
+    dtype: bfloat16
+    enable_prefix_caching: true
+    enable_cuda_graph: true
+    speculative:
+      enabled: true
+      method: dflash2
+      draft_model: z-lab/Qwen3.8-27B-DFlash2
+      num_tokens: 7
+      draft_sample_method: probabilistic
+    quantization:
+      kv_cache_dtype: bfloat16
+    capabilities:
+      - chat_completions
+      - tool_calling
+      - vision
+      - kv_eviction
+    args:
+      attention_backend: FLASH_ATTN
+      cudagraph_mode: FULL_AND_PIECEWISE
+      cudagraph_mm_encoder: true
+      mm_encoder_tp_mode: data
+      async_scheduling: true
+      use_v2_model_runner: true
+      prefix_caching_hash_algo: xxhash
+      mm_processor_cache_type: shm
+      allowed_local_media_path: /dev/shm/ruainfer/media
+      tool_call_parser: qwen3_coder
+      reasoning_parser: qwen3
+      mamba_cache_mode: align
+    env:
+      OMP_NUM_THREADS: "1"
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+
+  molmo:
+    api: grounder
+    backend: role_worker
+    adapter: molmo
+    runtime: vllm
+    model: allenai/Molmo2-8B
+    host: 127.0.0.1
+    port: 28320
+    gpus: [6]
+    tp: 1
+    gpu_memory_utilization: 0.32
+    max_model_len: 4096
+    max_num_seqs: 8
+    dtype: bfloat16
+    enable_cuda_graph: true
+    speculative:
+      enabled: true
+      method: point_ngram
+      num_tokens: 7
+      prompt_lookup_min: 2
+      prompt_lookup_max: 3
+    plugins:
+      - molmo_point_ngram
+    capabilities:
+      - ground
+      - ground_surface
+      - verify
+      - point_xy
+    options:
+      max_crops: 6
+      compile_mm_encoder: false
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: "1"
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+
+  fastseg:
+    api: segmenter
+    backend: role_worker
+    adapter: fast_perception
+    runtime: torch
+    model: FastSAM-x+SigLIP2
+    host: 127.0.0.1
+    port: 29324
+    gpus: [7]
+    tp: 1
+    gpu_memory_utilization: 0.08
+    max_model_len: 64
+    max_num_seqs: 64
+    dtype: bfloat16
+    enable_prefix_caching: false
+    enable_cuda_graph: true
+    capabilities:
+      - perceive
+      - segment
+      - category_batch
+      - mask_rle
+    options:
+      detector_checkpoint: /path/to/models/FastSAM-x.pt
+      matcher_checkpoint: google/siglip2-base-patch16-224
+      detector_dtype: fp16
+      prompt_mode: sam3_replace
+      include_unknown: false
+      max_regions_per_frame: 12
+      max_mask_area_ratio: 0.35
+      mask_nms_iou: 0.70
+      label_policy: margin
+      reject_margin: 0.02
+      allowed_categories:
+        - bowl
+        - plate
+        - mug
+        - cup
+        - bottle
+        - can
+        - box
+        - basket
+        - unknown
+      negative_prompts:
+        - a photo of a robot arm.
+        - a photo of a robot gripper.
+        - a photo of an empty background.
+        - a photo of a flat table or counter surface.
+        - a photo of a wall or floor.
+        - a photo of a wooden cabinet or drawer.
+        - a close-up of printed text or a label.
+      fastsam_cudagraph: true
+      siglip_cudagraph: true
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: "1"
+
+roles:
+  planner: qwen27b
+  observer: qwen27b
+  grounder: molmo
+  segmenter: fastseg

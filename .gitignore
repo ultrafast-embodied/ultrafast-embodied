@@ -1,0 +1,21 @@
+# Keep local inputs and outputs from earlier checkouts out of Git.
+/.vla/
+/runs/
+/models/
+/libero-assets/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.so
+.venv/
+.venv-*/
+*.nsys-rep
+*.sqlite
+*.log
+*.swp
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+RUA/Lento-1.0/8x-A800-80GB/kernels/vendor/*.tar.gz

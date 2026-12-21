@@ -1,0 +1,11 @@
+# Isaac-GR00T full-pipeline BF16 export and TensorRT runtime.
+numpy==1.26.4
+ml-dtypes==0.5.4
+tensorrt-cu12==10.15.1.29
+onnx==1.19.1
+onnxscript==0.7.0
+onnx-ir==0.2.1
+onnx-graphsurgeon==0.6.1
+onnxconverter-common==1.16.0
+onnxruntime-gpu==1.22.0
+polygraphy==0.53.6
